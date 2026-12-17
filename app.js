@@ -18,9 +18,9 @@ const toolIcons = {
 const videos = [
   {
     id: "lse",
-    title: "iFOREX — Extended Company Profile",
-    titleHe: "iFOREX — פרופיל חברה מורחב",
-    description: "An extended profile film introducing iFOREX and the milestones that shaped the company. I worked with the scriptwriter to build the story, then carried it from concept through visual direction, graphics, editing and motion to final delivery.",
+    title: "iFOREX: From Private to Public",
+    titleHe: "פרופיל חברה של iFOREX",
+    description: "Created for iFOREX’s IPO, this profile introduced the company to public markets and showed how its varied capabilities come together. I collaborated with the design team and copywriter, shaping the story through graphics, editing and motion.",
     descriptionHe: "סרט תדמית מורחב המציג את iFOREX באמצעות שפה חזותית, גרפיקה, עריכה ומושן. בעבודה עם התסריטאית בניתי את הסיפור סביב אבני הדרך המרכזיות של החברה, מהקונספט ועד למסירה הסופית.",
     poster: `${ASSET}frames/LSE-main.jpg`,
     video: `${ASSET}videos/LSE-IPO_Video.mp4`,
@@ -28,9 +28,9 @@ const videos = [
   },
   {
     id: "30years",
-    title: "30 Years of iFOREX",
+    title: "30 Years of iFOREX: Then & Now",
     titleHe: "30 שנה ל־iFOREX",
-    description: "Created to celebrate 30 years of iFOREX, this brand film follows the company’s evolution over time. I shaped the visual direction, then used editing and motion to connect the story into a concise celebration of the brand.",
+    description: "Created to mark iFOREX’s 30-year journey, this film moves from early trading computers and software to today’s modern platforms. I created most of the visuals with AI, then used light editing to connect the different eras.",
     descriptionHe: "עיצבתי את השפה החזותית, ערכתי והוספתי מושן לסרט מותג קצר לציון 30 שנה ל־iFOREX.",
     poster: `${ASSET}frames/30yearsShort_br1_eng.jpg`,
     video: `${ASSET}videos/30yearsShort_br1_eng.mp4`,
@@ -40,7 +40,7 @@ const videos = [
     id: "samurai",
     title: "7 Samurai",
     titleHe: "7 Samurai",
-    description: "Part of a broader campaign inspired by Japanese order and precision, the film tells a story about bringing discipline to the way we work to achieve strong results. I developed the visual direction and edited the piece to carry that idea through the campaign.",
+    description: "Part of the iFOREX “Trade Like a Japanese” campaign, this film draws on Japanese precision, tradition and discipline to frame a thoughtful approach to trading. I shaped the visual direction and edited it to express preparation, focus and purposeful action.",
     descriptionHe: "פיתחתי את הכיוון החזותי וערכתי סרט קידום לפרויקט 7 Samurai.",
     poster: `${ASSET}frames/7Samurai_TLJ_br1_eng.jpg`,
     video: `${ASSET}videos/7Samurai_TLJ_br1_eng.mp4`,
@@ -50,7 +50,7 @@ const videos = [
     id: "iforex-app",
     title: "iFOREX App",
     titleHe: "אפליקציית iFOREX",
-    description: "This App Store video makes the iFOREX app feel simple to use, moving quickly through its main features while keeping the walkthrough detailed. I designed the visual approach, edited the sequence and added motion to keep each transition clear.",
+    description: "Created for App Store and Google Play, this upbeat promo introduces selected iFOREX app features. I designed, edited and animated the sequence to make the product feel clear, engaging and easy to explore.",
     descriptionHe: "עיצבתי, ערכתי והוספתי מושן לסרטון App Store המציג את אפליקציית iFOREX.",
     poster: `${ASSET}frames/AppStoreVideo2025_br1_eng.jpg`,
     video: `${ASSET}videos/AppStoreVideo2025_br1_eng.mp4`,
@@ -58,37 +58,67 @@ const videos = [
   },
   {
     id: "ferencvaros",
-    title: "Ferencváros",
+    title: "Ferencváros: iFOREX Sponsorship",
     titleHe: "Ferencváros",
-    description: "This promotional film presents Ferencváros through a focused visual story. I edited the footage and created the supporting graphics and motion design, bringing the different elements together in a consistent sequence.",
+    description: "Created for iFOREX’s sponsorship of Ferencváros, this film introduces the Hungarian club and draws parallels with iFOREX. I edited the footage and created graphics and motion to connect training, discipline and sound decisions with the pursuit of achievement.",
     descriptionHe: "ערכתי סרטון קידום ל־Ferencváros ויצרתי עבורו גרפיקה ומושן.",
     poster: `${ASSET}frames/Ferencvaroc_Site_NoDisc.jpg`,
     video: `${ASSET}videos/Ferencvaroc_Site_NoDisc.mp4`,
     tools: ["Ps", "Ai", "Ae", "Pr"],
   },
   {
-    id: "chartiq",
-    title: "ChartIQ",
-    titleHe: "ChartIQ",
-    description: "This product video introduces the ChartIQ interface through a guided screen walkthrough. I shaped the edit around the interface demonstrations so viewers can follow the product experience clearly.",
-    descriptionHe: "ערכתי סרטון מוצר שמציג לצופים את הממשק של ChartIQ באופן ברור ומדורג.",
-    poster: `${ASSET}frames/ChartIQ_br1_eng.jpg`,
-    video: `${ASSET}videos/ChartIQ_br1_eng.mp4`,
-    tools: ["Ae", "Camtasia", "ElevenLabs"],
+    id: "be-your-best",
+    title: "Be Your Best",
+    description: "Part of iFOREX’s “Be Your Best” campaign, this film encourages users to build confidence step by step. Drawing on the company’s 25 years of experience, I helped shape a story about learning, steady progress and growing toward your potential.",
+    poster: `${ASSET}frames/BeYourBest_br1_eng.png`,
+    video: `${ASSET}videos/BeYourBest_br1_eng.mp4`,
+    tools: ["Ps", "Ai", "Ae", "Pr", "Camtasia", "Revoicer"],
   },
   {
-    id: "japanese-production",
-    title: "Japanese Production",
-    titleHe: "Japanese Production",
-    description: "This behind-the-scenes film offers a look into a Japanese production and the work taking place around it. I edited the footage to bring the production moments together into a clear, continuous view of the process.",
-    descriptionHe: "ערכתי סרט מאחורי הקלעים שמעניק הצצה להפקה יפנית.",
-    poster: `${ASSET}frames/JapaneseProduction_br1_eng.jpg`,
-    video: `${ASSET}videos/JapaneseProduction_br1_eng.mp4`,
-    tools: ["Ps", "Ae", "Pr", "Revoicer"],
+    id: "deposit-bonus-promotion",
+    title: "Deposit Bonus Promotion",
+    description: "This archived iFOREX campaign explains how the deposit-bonus offer was presented at the time. Simple illustrations show a deposit paired with bonus funds, followed by the steps for joining through a live account and client portal.",
+    poster: `${ASSET}frames/PromotionsWPV.png`,
+    video: `${ASSET}videos/PromotionsWPV.mp4`,
+    tools: ["Ps", "Ai", "Ae", "Revoicer"],
+  },
+  {
+    id: "trade-like-japanese-trader",
+    title: "Trade Like a Japanese Trader",
+    description: "Part of iFOREX’s “Trade Like a Japanese” campaign, this film uses sushi-making as a dramatic metaphor for precise, disciplined trading. I shaped the visual direction around sharp technique and careful preparation, linking Japanese kitchen craft with professional market practice.",
+    poster: `${ASSET}frames/TradeLikeJapaneseTrader_br1_eng_VO.png`,
+    video: `${ASSET}videos/TradeLikeJapaneseTrader_br1_eng_VO.mp4`,
+    tools: ["Ae", "Pr", "Revoicer"],
+  },
+  {
+    id: "uncertain-times",
+    title: "Uncertain Times",
+    description: "A concise iFOREX Europe brand spot about making considered decisions when markets feel uncertain. The film connects timely market insights with the idea of acting more thoughtfully, then ends with a direct invitation to explore the platform.",
+    poster: `${ASSET}frames/UncertainTimes_br3_eng.png`,
+    video: `${ASSET}videos/UncertainTimes_br3_eng.mp4`,
+    tools: ["Ps", "Ae", "Pr", "Camtasia", "Revoicer"],
+  },
+  {
+    id: "iforex-affiliate-india",
+    title: "iFOREX Affiliate Campaign — India",
+    description: "Created for India, this recruitment film presents iFOREX’s affiliate program and its role in broadening local reach. It highlights the market’s scale and introduces the partner platform. I helped shape a clear, approachable message for prospective affiliates.",
+    poster: `${ASSET}frames/WhyWorkAsAn_iFOREX_IB_br3_eng.png`,
+    video: `${ASSET}videos/WhyWorkAsAn_iFOREX_IB_br3_eng.mp4`,
+    tools: ["Ps", "Ai", "Ae", "Pr", "Camtasia", "Fi", "Midjourney", "Revoicer"],
   },
 ];
 
 const creatives = [
+  {
+    id: "nextgold",
+    title: "Next Gold",
+    titleHe: "Next Gold",
+    description: "The Next Gold campaign pairs gold imagery and platform screens with a clear account offer. I set the visual direction and designed desktop and mobile banners, adapting the layout to each format while keeping the campaign visually consistent.",
+    descriptionHe: "קבעתי את הכיוון החזותי ועיצבתי את באנרי הקמפיין של Next Gold לדסקטופ ולמובייל, תוך שמירה על שפה אחידה בשני הפורמטים.",
+    desktopPreview: `${ASSET}projects/NextGold_br1_desktop_mas.jpg`,
+    mobilePreview: `${ASSET}projects/NextGold_br1_mobile_mas.jpg`,
+    tools: ["Ps", "Ai", "Midjourney", "Fi"],
+  },
   {
     id: "challenge",
     title: "Challenge Yourself",
@@ -98,16 +128,6 @@ const creatives = [
     image: `${ASSET}projects/ChallengeYourself_br1_300x250_mas.jpg`,
     galleryImage: `${ASSET}projects/gallery-challenge.png`,
     tools: ["Ps", "Ai", "Midjourney"],
-  },
-  {
-    id: "nextgold",
-    title: "Next Gold",
-    titleHe: "Next Gold",
-    description: "The Next Gold campaign invites traders to open a gold account, pairing gold imagery and platform screens with a clear offer. I set the visual direction and designed the desktop and mobile banners, adapting the layout while keeping the campaign consistent across both formats.",
-    descriptionHe: "קבעתי את הכיוון החזותי ועיצבתי את באנרי הקמפיין של Next Gold לדסקטופ ולמובייל, תוך שמירה על שפה אחידה בשני הפורמטים.",
-    desktopPreview: `${ASSET}projects/NextGold_br1_desktop_mas.jpg`,
-    mobilePreview: `${ASSET}projects/NextGold_br1_mobile_mas.jpg`,
-    tools: ["Ps", "Ai", "Midjourney", "Fi"],
   },
   {
     id: "teach-you",
@@ -179,50 +199,54 @@ const websites = [
 
 const tutorials = [
   {
-    id: "trade-signals",
-    title: "What Are Trade Signals?",
-    titleHe: "מהם Trade Signals?",
-    description: "An explainer introducing trade signals, the timeframes they cover and where to find them on the platform.",
-    descriptionHe: "סרטון הסבר על Trade Signals, טווחי הזמן שלהם ואיפה למצוא אותם בפלטפורמה.",
-    poster: `${ASSET}tutorials/trade-signals.jpg`,
-    video: `${ASSET}videos/TradingSignals_eng_new.mp4`,
-    tools: ["Ai", "Ae", "ElevenLabs", "Revoicer", "Midjourney"],
+    id: "platform-introduction",
+    title: "iFOREX Platform Introduction",
+    description: "A guided introduction to the iFOREX platform, moving from the dashboard through charts, tutorials, learning resources and Trade Signals. It also outlines the three steps shown for getting started: fund an account, complete registration and open a first deal.",
+    poster: `${ASSET}frames/INTRO-NEW.png`,
+    video: `${ASSET}videos/INTRO-NEW.mp4`,
+    tools: ["Ai", "Ae", "Camtasia", "ElevenLabs"],
   },
   {
     id: "setup-account",
     title: "Set Up an Account",
     titleHe: "פתיחת חשבון",
-    description: "A short walkthrough of setting up an account and getting started on the platform.",
+    description: "This onboarding film shows opening a demo or live account, then introduces the platform’s instruments and deal-management tools. It presents account creation as a first step toward exploring market categories and iFOREX’s learning and decision-support resources.",
     descriptionHe: "הדרכה קצרה לפתיחת חשבון ולהתחלת העבודה בפלטפורמה.",
     poster: `${ASSET}tutorials/setup-account.jpg`,
     video: `${ASSET}videos/SetupAccount_eng.mp4`,
     tools: ["Ps", "Ai", "Ae", "Revoicer"],
   },
   {
-    id: "powerful-tools",
-    title: "Access Powerful Tools",
-    titleHe: "גישה לכלי מסחר",
-    description: "A short explainer about Market Buzz and Pulse.",
-    descriptionHe: "סרטון הסבר קצר על Market Buzz ו־Pulse.",
-    poster: `${ASSET}tutorials/powerful-tools.jpg`,
-    video: `${ASSET}videos/AccessPower_br3_eng.mp4`,
-    tools: ["Ai", "Ae", "Pr"],
+    id: "trade-signals",
+    title: "What Are Trade Signals?",
+    titleHe: "מהם Trade Signals?",
+    description: "An educational walkthrough of iFOREX Trade Signals across short, medium and long timeframes. It explains where to find them and how Chart View opens deeper analysis, including alternative scenarios and potential support or resistance levels.",
+    descriptionHe: "סרטון הסבר על Trade Signals, טווחי הזמן שלהם ואיפה למצוא אותם בפלטפורמה.",
+    poster: `${ASSET}tutorials/trade-signals.jpg`,
+    video: `${ASSET}videos/TradingSignals_eng_new.mp4`,
+    tools: ["Ai", "Ae", "ElevenLabs", "Revoicer", "Midjourney"],
   },
   {
-    id: "use-funds",
-    title: "Use These Funds",
-    titleHe: "שימוש בכספים",
-    description: "An educational video from the iFOREX library.",
-    descriptionHe: "סרטון הדרכה מתוך ספריית iFOREX.",
-    poster: `${ASSET}tutorials/use-these-funds.jpg`,
-    video: `${ASSET}videos/UseTheseFunds_br1_eng.mp4`,
-    tools: ["Ps", "Ai", "Ae", "Pr"],
+    id: "follow-the-experts",
+    title: "Follow the Experts",
+    description: "This explainer introduces iFOREX Trading Rooms through live demonstrations by independent market experts. Viewers see how the rooms discuss entries, risk management, trade protection and results, while also pointing to technical and fundamental analysis as tools for understanding each decision.",
+    poster: `${ASSET}frames/FollowTheExperts.png`,
+    video: `${ASSET}videos/FollowTheExperts.mp4`,
+    tools: ["Ps", "Ai", "Ae", "Camtasia", "ElevenLabs"],
+  },
+  {
+    id: "fibonacci-strategy",
+    title: "Fibonacci Trading Strategy",
+    description: "I created this pure motion-graphics explainer after researching Fibonacci in nature and its connection to trading. I selected natural examples linked to the golden ratio and used motion graphics to connect those patterns with Fibonacci retracement levels on market charts.",
+    poster: `${ASSET}frames/WhatIsFibonacciVid_br1_mas.png`,
+    video: `${ASSET}videos/WhatIsFibonacciVid_br1_mas.mp4`,
+    tools: ["Ps", "Ai", "Ae", "Camtasia", "ElevenLabs"],
   },
   {
     id: "get-notified",
     title: "Get Notified",
     titleHe: "קבלת התראות",
-    description: "A short educational video about notifications.",
+    description: "An app promo showing news and iFOREX updates arriving as lock-screen notifications before shifting to the trading app. It ends with a download prompt and presents alerts as a convenient way to stay informed while away from the platform.",
     descriptionHe: "סרטון הדרכה קצר על התראות.",
     poster: `${ASSET}tutorials/get-notified.jpg`,
     video: `${ASSET}videos/GetNotified_br1_eng.mp4`,
@@ -232,31 +256,31 @@ const tutorials = [
 
 const categories = {
   videos: { items: videos, selected: "lse", layout: "video", galleryLayout: "wide" },
-  creatives: { items: creatives, selected: "challenge", layout: "creative", galleryLayout: "square" },
+  creatives: { items: creatives, selected: "nextgold", layout: "creative", galleryLayout: "square" },
   websites: { items: websites, selected: "skylabs", layout: "website", galleryLayout: "website" },
-  tutorials: { items: tutorials, selected: "trade-signals", layout: "video", galleryLayout: "wide" },
+  tutorials: { items: tutorials, selected: "platform-introduction", layout: "video", galleryLayout: "wide" },
 };
 
 const copy = {
   en: {
     role: "Senior Marketing Designer", specialty: "Video & Motion",
     bio: "I turn marketing briefs into campaigns, brand films and digital experiences. With 15+ years in fintech, technology and media, I shape ideas from concept through design and motion.",
-    cv: "CV", email: "Email", contactMe: "Contact me", videos: "Videos", creatives: "Marketing Creatives", websites: "Websites", tutorials: "Tutorials & Education",
+    cv: "CV", email: "Email", myProfile: "My profile", contactMe: "Contact me", videos: "Videos", creatives: "Marketing Creatives", websites: "Websites", tutorials: "Tutorials & Education",
     moreVideos: "More videos", moreCreatives: "More creatives", moreWebsites: "More websites", moreTutorials: "More tutorials",
     previousProjects: "Previous projects", nextProjects: "Next projects", galleryNavigation: "Gallery navigation", projectGallery: "Project gallery",
     toolsUsed: "Tools used", visitSite: "Visit website", openProject: "Open project", websiteProject: "Website project",
     websitePreview: "Desktop and mobile website previews. Hover, focus or tap to preview scrolling.",
-    footerTitle: "Let’s make<br />something move.", play: "Play", featured: "Selected work",
+    footerNoteLabel: "A Note About These <span class=\"title-hook\">Projects</span>", footerDisclaimer: "I’m sharing selected work from around 14 years with iFOREX and its group companies to show my contribution, not to advertise the brands. Most projects were created hands-on before AI became part of my workflow; all rights remain with their respective owners.", play: "Play", featured: "Selected work",
   },
   he: {
     role: "מעצב שיווק בכיר", specialty: "וידאו ומושן",
     bio: "אני הופך בריפים שיווקיים לקמפיינים, סרטי מותג וחוויות דיגיטליות. עם יותר מ־15 שנות ניסיון בפינטק, טכנולוגיה ומדיה, אני מפתח רעיונות מהקונספט ועד לעיצוב ולמושן.",
-    cv: "קורות חיים", email: "דוא״ל", contactMe: "דברו איתי", videos: "וידאו", creatives: "קריאייטיב שיווקי", websites: "אתרים", tutorials: "הדרכות ולמידה",
+    cv: "קורות חיים", email: "דוא״ל", myProfile: "הפרופיל שלי", contactMe: "דברו איתי", videos: "וידאו", creatives: "קריאייטיב שיווקי", websites: "אתרים", tutorials: "הדרכות ולמידה",
     moreVideos: "עוד סרטונים", moreCreatives: "עוד קריאייטיבים", moreWebsites: "עוד אתרים", moreTutorials: "עוד הדרכות",
     previousProjects: "פרויקטים קודמים", nextProjects: "פרויקטים הבאים", galleryNavigation: "דפדוף בגלריה", projectGallery: "גלריית פרויקטים",
     toolsUsed: "כלים בשימוש", visitSite: "מעבר לאתר", openProject: "פתיחת הפרויקט", websiteProject: "פרויקט אתר",
     websitePreview: "תצוגת אתר למחשב ולמובייל. מעבר, מיקוד או נגיעה להצגת גלילה.",
-    footerTitle: "בואו ניצור<br />משהו שזז.", play: "הפעלת הסרטון", featured: "עבודות נבחרות",
+    footerNoteLabel: "הערה על הפרויקטים <span class=\"title-hook\">האלה</span>", footerDisclaimer: "אני משתף כאן מבחר עבודות מתקופה של כ־14 שנים עם iFOREX וחברות בקבוצה, כדי להציג את התרומה שלי ולא לפרסם את המותגים. רוב הפרויקטים נוצרו בעבודה ידנית לפני שכלי AI הפכו לחלק מתהליך העבודה שלי; כל הזכויות שמורות לבעליהן.", play: "הפעלת הסרטון", featured: "עבודות נבחרות",
   },
 };
 
@@ -269,25 +293,29 @@ const categoryLabels = {
 
 const state = { language: "en", category: "videos", selectedId: "lse" };
 const titleHooks = {
-  lse: { en: "Extended", he: "מורחב" },
+  lse: { en: "Public", he: "פרופיל" },
   "30years": { en: "30 Years", he: "30 שנה" },
   samurai: { en: "Samurai", he: "Samurai" },
   "iforex-app": { en: "App", he: "אפליקציית" },
-  ferencvaros: { en: "Ferencváros", he: "Ferencváros" },
-  chartiq: { en: "ChartIQ", he: "ChartIQ" },
-  "japanese-production": { en: "Production", he: "הפקה" },
-  challenge: { en: "Challenge Yourself", he: "Challenge Yourself" },
-  nextgold: { en: "Next Gold", he: "Next Gold" },
-  silverrush: { en: "Silver Rush", he: "Silver Rush" },
-  "teach-you": { en: "Teach You", he: "Teach You" },
+  ferencvaros: { en: "Sponsorship", he: "Ferencváros" },
+  "be-your-best": { en: "Best" },
+  "deposit-bonus-promotion": { en: "Bonus" },
+  "trade-like-japanese-trader": { en: "Japanese" },
+  "uncertain-times": { en: "Uncertain" },
+  "iforex-affiliate-india": { en: "Affiliate" },
+  challenge: { en: "Challenge", he: "Challenge" },
+  nextgold: { en: "Gold", he: "Gold" },
+  silverrush: { en: "Silver", he: "Silver" },
+  "teach-you": { en: "Teach", he: "Teach" },
   "aim-profits": { en: "Profits", he: "Profits" },
   "save-invest": { en: "Invest", he: "Invest" },
   skylabs: { en: "SkyLabs", he: "SkyLabs" },
   iforfintech: { en: "iForFintech", he: "iForFintech" },
-  "trade-signals": { en: "Trade Signals", he: "Trade Signals" },
+  "platform-introduction": { en: "Platform" },
+  "trade-signals": { en: "Signals", he: "Signals" },
   "setup-account": { en: "Account", he: "חשבון" },
-  "powerful-tools": { en: "Tools", he: "כלי מסחר" },
-  "use-funds": { en: "Funds", he: "כספים" },
+  "follow-the-experts": { en: "Experts" },
+  "fibonacci-strategy": { en: "Fibonacci" },
   "get-notified": { en: "Notified", he: "התראות" },
 };
 const elements = {
@@ -385,7 +413,7 @@ function applyLanguage() {
   document.querySelectorAll("[data-language]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.language === state.language));
   });
-  document.querySelector(".contact-icons").setAttribute("aria-label", state.language === "he" ? "דרכי קשר" : "Contact links");
+  document.querySelector(".hero-contact-block .contact-icons").setAttribute("aria-label", state.language === "he" ? "קישורים לפרופיל המקצועי" : "Professional profile links");
   renderContent();
 }
 
@@ -421,6 +449,9 @@ function clearVideo() {
 function renderTools(item) {
   elements.tools.replaceChildren();
   const tools = item.tools || [];
+  const twoRows = tools.length > 5 || item.id === "iforex-affiliate-india";
+  elements.tools.classList.toggle("is-two-row", twoRows);
+  elements.tools.style.setProperty("--tool-columns", String(tools.length > 6 ? 4 : 3));
   elements.toolsBlock.hidden = tools.length === 0;
   tools.forEach((key) => {
     const icon = toolIcons[key];
@@ -555,6 +586,8 @@ function renderGallery() {
   const items = category.items;
   elements.gallery.dataset.layout = category.galleryLayout;
   elements.gallery.dataset.category = state.category;
+  elements.gallery.classList.toggle("is-tutorial-gallery", state.category === "tutorials");
+  elements.gallery.classList.toggle("is-paged-desktop-gallery", state.category === "videos" || state.category === "tutorials");
   elements.gallery.setAttribute("aria-label", copy[state.language].projectGallery);
   elements.galleryPrevious.setAttribute("aria-label", copy[state.language].previousProjects);
   elements.galleryNext.setAttribute("aria-label", copy[state.language].nextProjects);
@@ -620,7 +653,37 @@ function updateGalleryPager() {
     elements.galleryPager.style.setProperty("--gallery-thumb-height", `${thumbnailRect.height}px`);
     elements.galleryPager.style.setProperty("--gallery-nav-center", `${centerY}px`);
   }
-  const overflowing = elements.gallery.scrollWidth - elements.gallery.clientWidth > 1;
+  const cards = [...elements.gallery.querySelectorAll(".gallery-card")];
+  const firstCard = cards[0];
+  const cardWidth = firstCard?.getBoundingClientRect().width || 0;
+  const gap = Number.parseFloat(getComputedStyle(elements.gallery).columnGap) || 0;
+  const step = cardWidth + gap;
+  const desktop = window.matchMedia("(min-width: 961px)").matches;
+  const desktopPagedGallery = desktop && elements.gallery.classList.contains("is-paged-desktop-gallery");
+  const naturalWidth = cards.length * cardWidth + Math.max(0, cards.length - 1) * gap;
+  const tutorialGallery = elements.gallery.classList.contains("is-tutorial-gallery");
+  const desktopCarouselLimit = tutorialGallery ? 1320 : 1140;
+  const availableCarouselWidth = Math.min(elements.galleryPager.parentElement.clientWidth, desktopCarouselLimit);
+  const overflowing = desktopPagedGallery
+    ? naturalWidth > availableCarouselWidth + 1
+    : elements.gallery.scrollWidth - elements.gallery.clientWidth > 1;
+  elements.galleryPager.classList.toggle("has-overflow", overflowing);
+  if (desktopPagedGallery && overflowing && step > 0) {
+    const availableWidth = Math.min(1064, Math.max(0, elements.galleryPager.clientWidth - 76));
+    const visibleCards = Math.max(1, Math.min(5, Math.floor((availableWidth + gap) / step)));
+    const visibleWidth = visibleCards * cardWidth + Math.max(0, visibleCards - 1) * gap;
+    elements.gallery.style.setProperty("--gallery-visible-width", `${visibleWidth}px`);
+    elements.galleryPager.style.setProperty("--gallery-visible-width", `${visibleWidth}px`);
+  } else {
+    elements.gallery.style.removeProperty("--gallery-visible-width");
+    elements.galleryPager.style.removeProperty("--gallery-visible-width");
+  }
+  const visibleCount = step > 0
+    ? Math.max(1, Math.floor((elements.gallery.clientWidth + gap) / step))
+    : cards.length;
+  const pageSize = Math.max(1, desktopPagedGallery ? Math.min(5, visibleCount) : visibleCount);
+  const lastPageStart = Math.max(0, cards.length - pageSize);
+  const galleryEnd = desktopPagedGallery ? lastPageStart * step : null;
   const maxScroll = Math.max(0, elements.gallery.scrollWidth - elements.gallery.clientWidth);
   const clipsLeft = overflowing && elements.gallery.scrollLeft > 1;
   const clipsRight = overflowing && elements.gallery.scrollLeft < maxScroll - 1;
@@ -637,7 +700,6 @@ function updateGalleryPager() {
     const rect = thumbnail.getBoundingClientRect();
     return rect.right > galleryRect.right + 1 && rect.left < galleryRect.right - 1;
   });
-  elements.galleryPager.classList.toggle("has-overflow", overflowing);
   elements.galleryPager.classList.toggle("has-left-overflow", clipsLeft);
   elements.galleryPager.classList.toggle("has-right-overflow", clipsRight);
   elements.galleryPager.classList.toggle("has-left-image-clip", clipsImageLeft);
@@ -645,12 +707,31 @@ function updateGalleryPager() {
   elements.gallery.classList.toggle("is-overflowing", overflowing);
   elements.gallery.classList.toggle("is-centered", !overflowing);
   elements.galleryPrevious.disabled = !overflowing || elements.gallery.scrollLeft <= 1;
-  elements.galleryNext.disabled = !overflowing || elements.gallery.scrollLeft >= maxScroll - 1;
+  elements.galleryNext.disabled = !overflowing || elements.gallery.scrollLeft >= (galleryEnd ?? maxScroll) - 1;
 }
 
 function pageGallery(direction) {
-  const distance = Math.max(160, Math.round(elements.gallery.clientWidth * 0.82));
-  elements.gallery.scrollBy({ left: direction * distance, behavior: "smooth" });
+  const cards = [...elements.gallery.querySelectorAll(".gallery-card")];
+  if (!cards.length) return;
+
+  const firstCard = cards[0];
+  const cardWidth = firstCard.getBoundingClientRect().width;
+  const gap = Number.parseFloat(getComputedStyle(elements.gallery).columnGap) || 0;
+  const desktopPagedGallery = (state.category === "videos" || state.category === "tutorials")
+    && window.matchMedia("(min-width: 961px)").matches;
+  const itemsPerPage = Math.max(1, Math.floor((elements.gallery.clientWidth + gap) / (cardWidth + gap)));
+  const pageSize = desktopPagedGallery ? Math.min(5, itemsPerPage) : itemsPerPage;
+  const step = cardWidth + gap;
+  const maxScroll = Math.max(0, elements.gallery.scrollWidth - elements.gallery.clientWidth);
+  const lastPageStart = Math.max(0, cards.length - pageSize);
+  const currentIndex = Math.round(elements.gallery.scrollLeft / step);
+  const targetIndex = direction > 0
+    ? Math.min(lastPageStart, currentIndex + pageSize)
+    : Math.max(0, currentIndex - pageSize);
+  const targetScroll = desktopPagedGallery
+    ? targetIndex * step
+    : Math.max(0, Math.min(maxScroll, elements.gallery.scrollLeft + direction * step * pageSize));
+  elements.gallery.scrollTo({ left: targetScroll, behavior: "smooth" });
 }
 
 function renderContent() {
@@ -975,15 +1056,15 @@ elements.video.addEventListener("ended", () => {
 
 if (window.portfolioContacts?.email) {
   const mailto = `mailto:${window.portfolioContacts.email}`;
-  document.querySelector("#email-link").href = mailto;
-  document.querySelector("#footer-contact").href = mailto;
+  document.querySelector("#mobile-email-link").href = mailto;
+  document.querySelector("#footer-email-link").href = mailto;
 }
 if (window.portfolioContacts?.linkedin) {
-  const linkedin = document.querySelector("#linkedin-link");
-  linkedin.href = window.portfolioContacts.linkedin;
+  document.querySelector("#linkedin-link").href = window.portfolioContacts.linkedin;
 }
 if (window.portfolioContacts?.whatsapp) {
-  document.querySelector("#whatsapp-link").href = window.portfolioContacts.whatsapp;
+  document.querySelector("#mobile-whatsapp-link").href = window.portfolioContacts.whatsapp;
+  document.querySelector("#footer-whatsapp-link").href = window.portfolioContacts.whatsapp;
 }
 
 renderContent();
@@ -993,7 +1074,21 @@ const heroTitle = document.querySelector(".hero h1");
 const heroRole = document.querySelector(".hero-role");
 const heroSpecialty = document.querySelector(".hero-specialty");
 const heroBio = document.querySelector(".hero-bio");
+const heroContent = document.querySelector(".hero-content");
+const heroContactBlock = document.querySelector(".hero-contact-block");
 let heroTypographyFrame = 0;
+
+function syncMobilePortraitCenter() {
+  if (!heroContent || !heroContactBlock) return;
+  if (!window.matchMedia("(max-width: 960px)").matches) {
+    heroContent.style.removeProperty("--portrait-shift-x");
+    return;
+  }
+  const contentBounds = heroContent.getBoundingClientRect();
+  const contactBounds = heroContactBlock.getBoundingClientRect();
+  const reservedLeft = Math.max(0, contactBounds.right - contentBounds.left);
+  heroContent.style.setProperty("--portrait-shift-x", `${reservedLeft / 2}px`);
+}
 
 function fitHeroTypography() {
   const heroLabels = [heroTitle, heroRole, heroSpecialty];
@@ -1045,7 +1140,14 @@ function fitHeroTypography() {
 }
 
 window.addEventListener("resize", fitHeroTypography, { passive: true });
+window.addEventListener("resize", syncMobilePortraitCenter, { passive: true });
 if ("ResizeObserver" in window && heroBio) new ResizeObserver(fitHeroTypography).observe(heroBio);
 if (heroTitle?.parentElement) new MutationObserver(fitHeroTypography).observe(heroTitle.parentElement, { childList: true, characterData: true, subtree: true });
 if (document.fonts?.ready) document.fonts.ready.then(fitHeroTypography);
 else fitHeroTypography();
+if (heroContactBlock) {
+  if ("ResizeObserver" in window) new ResizeObserver(syncMobilePortraitCenter).observe(heroContactBlock);
+  new MutationObserver(syncMobilePortraitCenter).observe(heroContactBlock, { childList: true, characterData: true, subtree: true });
+  if (document.fonts?.ready) document.fonts.ready.then(syncMobilePortraitCenter);
+  syncMobilePortraitCenter();
+}
