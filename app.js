@@ -23,7 +23,7 @@ const videos = [
     description: "Created for iFOREX’s IPO, this profile introduced the company to public markets and showed how its varied capabilities come together. I collaborated with the design team and copywriter, shaping the story through graphics, editing and motion.",
     descriptionHe: "סרט תדמית מורחב המציג את iFOREX באמצעות שפה חזותית, גרפיקה, עריכה ומושן. בעבודה עם התסריטאית בניתי את הסיפור סביב אבני הדרך המרכזיות של החברה, מהקונספט ועד למסירה הסופית.",
     poster: `${ASSET}frames/LSE-main.jpg`,
-    video: `${ASSET}videos/LSE-IPO_Video.mp4`,
+    vimeoId: "1256088118",
     tools: ["Ps", "Ai", "Ae", "Pr", "ElevenLabs"],
   },
   {
@@ -33,7 +33,7 @@ const videos = [
     description: "Created to mark iFOREX’s 30-year journey, this film moves from early trading computers and software to today’s modern platforms. I created most of the visuals with AI, then used light editing to connect the different eras.",
     descriptionHe: "עיצבתי את השפה החזותית, ערכתי והוספתי מושן לסרט מותג קצר לציון 30 שנה ל־iFOREX.",
     poster: `${ASSET}frames/30yearsShort_br1_eng.jpg`,
-    video: `${ASSET}videos/30yearsShort_br1_eng.mp4`,
+    vimeoId: "1256088067",
     tools: ["Ps", "Ae", "ElevenLabs", "Fi"],
   },
   {
@@ -43,7 +43,7 @@ const videos = [
     description: "Part of the iFOREX “Trade Like a Japanese” campaign, this film draws on Japanese precision, tradition and discipline to frame a thoughtful approach to trading. I shaped the visual direction and edited it to express preparation, focus and purposeful action.",
     descriptionHe: "פיתחתי את הכיוון החזותי וערכתי סרט קידום לפרויקט 7 Samurai.",
     poster: `${ASSET}frames/7Samurai_TLJ_br1_eng.jpg`,
-    video: `${ASSET}videos/7Samurai_TLJ_br1_eng.mp4`,
+    vimeoId: "1256088068",
     tools: ["Ae", "Pr", "Revoicer"],
   },
   {
@@ -53,7 +53,7 @@ const videos = [
     description: "Created for App Store and Google Play, this upbeat promo introduces selected iFOREX app features. I designed, edited and animated the sequence to make the product feel clear, engaging and easy to explore.",
     descriptionHe: "עיצבתי, ערכתי והוספתי מושן לסרטון App Store המציג את אפליקציית iFOREX.",
     poster: `${ASSET}frames/AppStoreVideo2025_br1_eng.jpg`,
-    video: `${ASSET}videos/AppStoreVideo2025_br1_eng.mp4`,
+    vimeoId: "1256088066",
     tools: ["Ps", "Ai", "Ae", "Camtasia"],
   },
   {
@@ -63,7 +63,7 @@ const videos = [
     description: "Created for iFOREX’s sponsorship of Ferencváros, this film introduces the Hungarian club and draws parallels with iFOREX. I edited the footage and created graphics and motion to connect training, discipline and sound decisions with the pursuit of achievement.",
     descriptionHe: "ערכתי סרטון קידום ל־Ferencváros ויצרתי עבורו גרפיקה ומושן.",
     poster: `${ASSET}frames/Ferencvaroc_Site_NoDisc.jpg`,
-    video: `${ASSET}videos/Ferencvaroc_Site_NoDisc.mp4`,
+    vimeoId: "1256088084",
     tools: ["Ps", "Ai", "Ae", "Pr"],
   },
   {
@@ -71,7 +71,7 @@ const videos = [
     title: "Be Your Best",
     description: "Part of iFOREX’s “Be Your Best” campaign, this film encourages users to build confidence step by step. Drawing on the company’s 25 years of experience, I helped shape a story about learning, steady progress and growing toward your potential.",
     poster: `${ASSET}frames/BeYourBest_br1_eng.png`,
-    video: `${ASSET}videos/BeYourBest_br1_eng.mp4`,
+    vimeoId: "1256088078",
     tools: ["Ps", "Ai", "Ae", "Pr", "Camtasia", "Revoicer"],
   },
   {
@@ -79,7 +79,7 @@ const videos = [
     title: "Deposit Bonus Promotion",
     description: "This archived iFOREX campaign explains how the deposit-bonus offer was presented at the time. Simple illustrations show a deposit paired with bonus funds, followed by the steps for joining through a live account and client portal.",
     poster: `${ASSET}frames/PromotionsWPV.png`,
-    video: `${ASSET}videos/PromotionsWPV.mp4`,
+    vimeoId: "1256088120",
     tools: ["Ps", "Ai", "Ae", "Revoicer"],
   },
   {
@@ -87,7 +87,7 @@ const videos = [
     title: "Trade Like a Japanese Trader",
     description: "Part of iFOREX’s “Trade Like a Japanese” campaign, this film uses sushi-making as a dramatic metaphor for precise, disciplined trading. I shaped the visual direction around sharp technique and careful preparation, linking Japanese kitchen craft with professional market practice.",
     poster: `${ASSET}frames/TradeLikeJapaneseTrader_br1_eng_VO.png`,
-    video: `${ASSET}videos/TradeLikeJapaneseTrader_br1_eng_VO.mp4`,
+    vimeoId: "1256088145",
     tools: ["Ae", "Pr", "Revoicer"],
   },
   {
@@ -95,7 +95,7 @@ const videos = [
     title: "Uncertain Times",
     description: "A concise iFOREX Europe brand spot about making considered decisions when markets feel uncertain. The film connects timely market insights with the idea of acting more thoughtfully, then ends with a direct invitation to explore the platform.",
     poster: `${ASSET}frames/UncertainTimes_br3_eng.png`,
-    video: `${ASSET}videos/UncertainTimes_br3_eng.mp4`,
+    vimeoId: "1256088165",
     tools: ["Ps", "Ae", "Pr", "Camtasia", "Revoicer"],
   },
   {
@@ -103,7 +103,7 @@ const videos = [
     title: "iFOREX Affiliate Campaign — India",
     description: "Created for India, this recruitment film presents iFOREX’s affiliate program and its role in broadening local reach. It highlights the market’s scale and introduces the partner platform. I helped shape a clear, approachable message for prospective affiliates.",
     poster: `${ASSET}frames/WhyWorkAsAn_iFOREX_IB_br3_eng.png`,
-    video: `${ASSET}videos/WhyWorkAsAn_iFOREX_IB_br3_eng.mp4`,
+    vimeoId: "1256088180",
     tools: ["Ps", "Ai", "Ae", "Pr", "Camtasia", "Fi", "Midjourney", "Revoicer"],
   },
 ];
@@ -203,7 +203,7 @@ const tutorials = [
     title: "iFOREX Platform Introduction",
     description: "A guided introduction to the iFOREX platform, moving from the dashboard through charts, tutorials, learning resources and Trade Signals. It also outlines the three steps shown for getting started: fund an account, complete registration and open a first deal.",
     poster: `${ASSET}frames/INTRO-NEW.png`,
-    video: `${ASSET}videos/INTRO-NEW.mp4`,
+    vimeoId: "1256088102",
     tools: ["Ai", "Ae", "Camtasia", "ElevenLabs"],
   },
   {
@@ -213,7 +213,7 @@ const tutorials = [
     description: "This onboarding film shows opening a demo or live account, then introduces the platform’s instruments and deal-management tools. It presents account creation as a first step toward exploring market categories and iFOREX’s learning and decision-support resources.",
     descriptionHe: "הדרכה קצרה לפתיחת חשבון ולהתחלת העבודה בפלטפורמה.",
     poster: `${ASSET}tutorials/setup-account.jpg`,
-    video: `${ASSET}videos/SetupAccount_eng.mp4`,
+    vimeoId: "1256088134",
     tools: ["Ps", "Ai", "Ae", "Revoicer"],
   },
   {
@@ -223,7 +223,7 @@ const tutorials = [
     description: "An educational walkthrough of iFOREX Trade Signals across short, medium and long timeframes. It explains where to find them and how Chart View opens deeper analysis, including alternative scenarios and potential support or resistance levels.",
     descriptionHe: "סרטון הסבר על Trade Signals, טווחי הזמן שלהם ואיפה למצוא אותם בפלטפורמה.",
     poster: `${ASSET}tutorials/trade-signals.jpg`,
-    video: `${ASSET}videos/TradingSignals_eng_new.mp4`,
+    vimeoId: "1256088158",
     tools: ["Ai", "Ae", "ElevenLabs", "Revoicer", "Midjourney"],
   },
   {
@@ -231,7 +231,7 @@ const tutorials = [
     title: "Follow the Experts",
     description: "This explainer introduces iFOREX Trading Rooms through live demonstrations by independent market experts. Viewers see how the rooms discuss entries, risk management, trade protection and results, while also pointing to technical and fundamental analysis as tools for understanding each decision.",
     poster: `${ASSET}frames/FollowTheExperts.png`,
-    video: `${ASSET}videos/FollowTheExperts.mp4`,
+    vimeoId: "1256088085",
     tools: ["Ps", "Ai", "Ae", "Camtasia", "ElevenLabs"],
   },
   {
@@ -239,7 +239,7 @@ const tutorials = [
     title: "Fibonacci Trading Strategy",
     description: "I created this pure motion-graphics explainer after researching Fibonacci in nature and its connection to trading. I selected natural examples linked to the golden ratio and used motion graphics to connect those patterns with Fibonacci retracement levels on market charts.",
     poster: `${ASSET}frames/WhatIsFibonacciVid_br1_mas.png`,
-    video: `${ASSET}videos/WhatIsFibonacciVid_br1_mas.mp4`,
+    vimeoId: "1256088173",
     tools: ["Ps", "Ai", "Ae", "Camtasia", "ElevenLabs"],
   },
   {
@@ -249,7 +249,7 @@ const tutorials = [
     description: "An app promo showing news and iFOREX updates arriving as lock-screen notifications before shifting to the trading app. It ends with a download prompt and presents alerts as a convenient way to stay informed while away from the platform.",
     descriptionHe: "סרטון הדרכה קצר על התראות.",
     poster: `${ASSET}tutorials/get-notified.jpg`,
-    video: `${ASSET}videos/GetNotified_br1_eng.mp4`,
+    vimeoId: "1256088097",
     tools: ["Ps", "Ai", "Ae"],
   },
 ];
@@ -437,9 +437,7 @@ function renderProjectTitle(item) {
 }
 
 function clearVideo() {
-  elements.video.pause();
   elements.video.removeAttribute("src");
-  elements.video.load();
   elements.video.hidden = true;
   elements.poster.hidden = false;
   elements.play.hidden = false;
@@ -618,7 +616,7 @@ function renderGallery() {
       monogram.textContent = labelFor(item, "title");
       thumb.append(monogram);
     }
-    if (item.video) {
+    if (item.vimeoId) {
       const playMark = document.createElement("span");
       playMark.className = "gallery-play";
       playMark.setAttribute("aria-hidden", "true");
@@ -1026,32 +1024,15 @@ if (softwareRail) {
   softwareRail.addEventListener("pointerleave", resumeSoftwareMarquee, { passive: true });
 }
 
-elements.play.addEventListener("click", async () => {
+elements.play.addEventListener("click", () => {
   const item = currentItem();
-  if (!item.video) return;
-  elements.video.src = item.video;
-  elements.video.poster = item.poster;
+  if (!item.vimeoId) return;
+  elements.video.src = `https://player.vimeo.com/video/${item.vimeoId}?autoplay=1&title=0&byline=0&portrait=0`;
+  elements.video.title = `${labelFor(item, "title")} — Vimeo video player`;
   elements.video.hidden = false;
   elements.poster.hidden = true;
   elements.play.hidden = true;
   elements.mediaFrame.classList.add("is-playing");
-  elements.video.load();
-  try { await elements.video.play(); }
-  catch {
-    elements.video.hidden = false;
-    elements.play.hidden = false;
-    elements.poster.hidden = false;
-    elements.mediaFrame.classList.remove("is-playing");
-  }
-});
-
-elements.video.addEventListener("ended", () => {
-  elements.video.pause();
-  elements.video.currentTime = 0;
-  elements.video.hidden = true;
-  elements.poster.hidden = false;
-  elements.play.hidden = false;
-  elements.mediaFrame.classList.remove("is-playing");
 });
 
 if (window.portfolioContacts?.email) {
@@ -1151,3 +1132,4 @@ if (heroContactBlock) {
   if (document.fonts?.ready) document.fonts.ready.then(syncMobilePortraitCenter);
   syncMobilePortraitCenter();
 }
+
