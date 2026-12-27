@@ -19,9 +19,7 @@ const videos = [
   {
     id: "lse",
     title: "iFOREX: From Private to Public",
-    titleHe: "פרופיל חברה של iFOREX",
     description: "Created for iFOREX’s IPO, this profile introduced the company to public markets and showed how its varied capabilities come together. I collaborated with the design team and copywriter, shaping the story through graphics, editing and motion.",
-    descriptionHe: "סרט תדמית מורחב המציג את iFOREX באמצעות שפה חזותית, גרפיקה, עריכה ומושן. בעבודה עם התסריטאית בניתי את הסיפור סביב אבני הדרך המרכזיות של החברה, מהקונספט ועד למסירה הסופית.",
     poster: "https://i.vimeocdn.com/video/2238729480-e1a5e72827be36e82bcae51a384d2503b7fa0a7b256e8c3f7be8666aa253dac9-d_640x360?&r=pad&region=us",
     galleryImage: "https://i.vimeocdn.com/video/2238729480-e1a5e72827be36e82bcae51a384d2503b7fa0a7b256e8c3f7be8666aa253dac9-d_640x360?&r=pad&region=us",
     vimeoId: "1256088118",
@@ -30,9 +28,7 @@ const videos = [
   {
     id: "30years",
     title: "30 Years of iFOREX: Then & Now",
-    titleHe: "30 שנה ל־iFOREX",
     description: "Created to mark iFOREX’s 30-year journey, this film moves from early trading computers and software to today’s modern platforms. I created most of the visuals with AI, then used light editing to connect the different eras.",
-    descriptionHe: "עיצבתי את השפה החזותית, ערכתי והוספתי מושן לסרט מותג קצר לציון 30 שנה ל־iFOREX.",
     poster: "https://i.vimeocdn.com/video/2238714810-e8d5309ebe01b9874dc41167b965ee62b605263d1e39731c41d5bd760f04c3a9-d_640x360?&r=pad&region=us",
     galleryImage: "https://i.vimeocdn.com/video/2238714810-e8d5309ebe01b9874dc41167b965ee62b605263d1e39731c41d5bd760f04c3a9-d_640x360?&r=pad&region=us",
     vimeoId: "1256088067",
@@ -41,9 +37,7 @@ const videos = [
   {
     id: "samurai",
     title: "7 Samurai",
-    titleHe: "7 Samurai",
     description: "Part of the iFOREX “Trade Like a Japanese” campaign, this film draws on Japanese precision, tradition and discipline to frame a thoughtful approach to trading. I shaped the visual direction and edited it to express preparation, focus and purposeful action.",
-    descriptionHe: "פיתחתי את הכיוון החזותי וערכתי סרט קידום לפרויקט 7 Samurai.",
     poster: "https://i.vimeocdn.com/video/2238731115-7469261e143874be3383b3b3bb5fb534a9dc34e0edd69dcf5ba0f154bfd8cdcb-d_640x360?&r=pad&region=us",
     galleryImage: "https://i.vimeocdn.com/video/2238731115-7469261e143874be3383b3b3bb5fb534a9dc34e0edd69dcf5ba0f154bfd8cdcb-d_640x360?&r=pad&region=us",
     vimeoId: "1256088068",
@@ -52,9 +46,7 @@ const videos = [
   {
     id: "iforex-app",
     title: "iFOREX App",
-    titleHe: "אפליקציית iFOREX",
     description: "Created for App Store and Google Play, this upbeat promo introduces selected iFOREX app features. I designed, edited and animated the sequence to make the product feel clear, engaging and easy to explore.",
-    descriptionHe: "עיצבתי, ערכתי והוספתי מושן לסרטון App Store המציג את אפליקציית iFOREX.",
     poster: "https://i.vimeocdn.com/video/2238714815-5777f27cd9a391131c5ec1962b14f820895f56623cbdfbd2d7f5d5d2230693db-d_640x360?&r=pad&region=us",
     galleryImage: "https://i.vimeocdn.com/video/2238714815-5777f27cd9a391131c5ec1962b14f820895f56623cbdfbd2d7f5d5d2230693db-d_640x360?&r=pad&region=us",
     vimeoId: "1256088066",
@@ -63,9 +55,7 @@ const videos = [
   {
     id: "ferencvaros",
     title: "Ferencváros: iFOREX Sponsorship",
-    titleHe: "Ferencváros",
     description: "Created for iFOREX’s sponsorship of Ferencváros, this film introduces the Hungarian club and draws parallels with iFOREX. I edited the footage and created graphics and motion to connect training, discipline and sound decisions with the pursuit of achievement.",
-    descriptionHe: "ערכתי סרטון קידום ל־Ferencváros ויצרתי עבורו גרפיקה ומושן.",
     poster: "https://i.vimeocdn.com/video/2238729163-d592ab5ffa28c8842f2910512b8edf76f37cbd544be30d20bcdd3be8ce7b533e-d_640x360?&r=pad&region=us",
     galleryImage: "https://i.vimeocdn.com/video/2238729163-d592ab5ffa28c8842f2910512b8edf76f37cbd544be30d20bcdd3be8ce7b533e-d_640x360?&r=pad&region=us",
     vimeoId: "1256088084",
@@ -122,9 +112,7 @@ const creatives = [
   {
     id: "nextgold",
     title: "Next Gold",
-    titleHe: "Next Gold",
     description: "The Next Gold campaign pairs gold imagery and platform screens with a clear account offer. I set the visual direction and designed desktop and mobile banners, adapting the layout to each format while keeping the campaign visually consistent.",
-    descriptionHe: "קבעתי את הכיוון החזותי ועיצבתי את באנרי הקמפיין של Next Gold לדסקטופ ולמובייל, תוך שמירה על שפה אחידה בשני הפורמטים.",
     desktopPreview: `${ASSET}projects/NextGold_br1_desktop_mas.jpg`,
     mobilePreview: `${ASSET}projects/NextGold_br1_mobile_mas.jpg`,
     tools: ["Ps", "Ai", "Midjourney", "Fi"],
@@ -132,9 +120,7 @@ const creatives = [
   {
     id: "challenge",
     title: "Challenge Yourself",
-    titleHe: "Challenge Yourself",
     description: "A campaign promoting a free trader kit. I shaped the visual direction and banner layout, building a clear message hierarchy around the offer in close collaboration with the copywriter.",
-    descriptionHe: "קמפיין לקידום ערכת מסחר ללא עלות. גיבשתי את הכיוון החזותי ואת פריסת הבאנרים, ובניתי היררכיית מסרים ברורה סביב ההצעה בשיתוף פעולה עם הקופירייטרית.",
     image: `${ASSET}projects/ChallengeYourself_br1_300x250_mas.jpg`,
     galleryImage: `${ASSET}projects/gallery-challenge.png`,
     tools: ["Ps", "Ai", "Midjourney"],
@@ -142,9 +128,7 @@ const creatives = [
   {
     id: "teach-you",
     title: "Teach You",
-    titleHe: "Teach You",
     description: "The Teach You banner promotes a 12-video course that lets viewers learn trading at their own pace. I shaped the visual direction and designed the layout around the course benefit, the learning scene and the call to action.",
-    descriptionHe: "פיתחתי את הכיוון החזותי ועיצבתי את באנר הקמפיין של Teach You, תוך בניית הפריסה סביב המסר המרכזי.",
     image: `${ASSET}projects/TeachYou_br1_300x250_mas.jpg`,
     galleryImage: `${ASSET}projects/gallery-teach-you.png`,
     tools: ["Ps", "Fi"],
@@ -152,9 +136,7 @@ const creatives = [
   {
     id: "aim-profits",
     title: "Aim for Profits",
-    titleHe: "Aim for Profits",
     description: "The Aim for Profits banner promotes a free guide to smart trading tactics. I developed the visual direction and built the layout around the guide, using market imagery to support the message and make the offer easy to spot.",
-    descriptionHe: "פיתחתי את הכיוון החזותי ועיצבתי את באנר Aim for Profits, תוך שימוש בדימויי שוק לתמיכה במסר הקמפיין.",
     image: `${ASSET}projects/AimForProfits_br1_300x250_mas.jpg`,
     galleryImage: `${ASSET}projects/gallery-aim-profits.png`,
     tools: ["Ps", "Fi"],
@@ -162,18 +144,14 @@ const creatives = [
   {
     id: "save-invest",
     title: "Save & Invest",
-    titleHe: "Save & Invest",
     description: "The Save & Invest creative contrasts two approaches to the same money: saving and investing. I developed the visual direction and designed the banner around that comparison, leading from the headline to the free-learning call to action.",
-    descriptionHe: "פיתחתי את הכיוון החזותי ועיצבתי את באנר Save & Invest, בשילוב מסר הקמפיין עם דימויים פיננסיים.",
     image: `${ASSET}projects/PDF-SaveInvest_300x250_mas.jpg`,
     tools: ["Ps", "Fi"],
   },
   {
     id: "silverrush",
     title: "Silver Rush",
-    titleHe: "Silver Rush",
     description: "The Silver Rush campaign promotes silver trading through a dedicated platform and a clear account offer. I set the visual direction and designed the desktop and mobile banners, balancing silver imagery, platform screens and campaign messaging across both formats.",
-    descriptionHe: "קבעתי את הכיוון החזותי ועיצבתי את באנרי הקמפיין של Silver Rush לדסקטופ ולמובייל, תוך שמירה על שפה אחידה בשני הפורמטים.",
     desktopPreview: `${ASSET}projects/SilverRush_br1_desktop_mas.jpg`,
     mobilePreview: `${ASSET}projects/SilverRush_br1_mobile_mas.jpg`,
     tools: ["Ps", "Ai", "Midjourney"],
@@ -184,9 +162,7 @@ const websites = [
   {
     id: "skylabs",
     title: "SkyLabs",
-    titleHe: "SkyLabs",
     description: "I designed and built the responsive SkyLabs website in Wix for an iFOREX group company. My work covered UX/UI, the jobs system and CV file management, followed by quality checks across desktop and mobile.",
-    descriptionHe: "אתר רספונסיבי לחברה בקבוצת iFOREX, שתוכנן ונבנה מאפס ב־Wix. העבודה כללה UX/UI, מערכת משרות, ניהול קובצי קורות חיים ובדיקות בדסקטופ ובמובייל.",
     tools: ["Ps", "Ai", "Pr", "Fi", "Wi"],
     desktopPreview: `${ASSET}websites/skylabs-desktop.jpg`,
     mobilePreview: `${ASSET}websites/skylabs-mobile.jpg`,
@@ -196,9 +172,7 @@ const websites = [
   {
     id: "iforfintech",
     title: "iForFintech",
-    titleHe: "iForFintech",
     description: "As part of the design team, I built and continuously maintained the iForFintech website in Wix. I created focused site experiences for recruiters and applicants, with dedicated areas for each audience.",
-    descriptionHe: "כחלק מצוות העיצוב, בניתי ותפעלתי באופן שוטף את אתר iForFintech ב־Wix, ויצרתי בו חוויות ממוקדות למגייסים ולנרשמים.",
     tools: ["Ps", "Ai", "Pr", "Fi", "Wi"],
     desktopPreview: `${ASSET}websites/iforfintech-desktop.jpg`,
     mobilePreview: `${ASSET}websites/iforfintech-mobile.jpg`,
@@ -219,9 +193,7 @@ const tutorials = [
   {
     id: "setup-account",
     title: "Set Up an Account",
-    titleHe: "פתיחת חשבון",
     description: "This onboarding film shows opening a demo or live account, then introduces the platform’s instruments and deal-management tools. It presents account creation as a first step toward exploring market categories and iFOREX’s learning and decision-support resources.",
-    descriptionHe: "הדרכה קצרה לפתיחת חשבון ולהתחלת העבודה בפלטפורמה.",
     poster: "https://i.vimeocdn.com/video/2238714941-ad032bb3698fc69e76e413399b48db05ee24fa894b074e1e87f32bab1aff992b-d_640x360?&r=pad&region=us",
     vimeoId: "1256088134",
     tools: ["Ps", "Ai", "Ae", "Revoicer"],
@@ -229,9 +201,7 @@ const tutorials = [
   {
     id: "trade-signals",
     title: "What Are Trade Signals?",
-    titleHe: "מהם Trade Signals?",
     description: "An educational walkthrough of iFOREX Trade Signals across short, medium and long timeframes. It explains where to find them and how Chart View opens deeper analysis, including alternative scenarios and potential support or resistance levels.",
-    descriptionHe: "סרטון הסבר על Trade Signals, טווחי הזמן שלהם ואיפה למצוא אותם בפלטפורמה.",
     poster: "https://i.vimeocdn.com/video/2238730008-fdf9f4bec8c107362e2fd09ac32a13ceaff489cb1aed3067605c08c021e287b1-d_640x360?&r=pad&region=us",
     vimeoId: "1256088158",
     tools: ["Ai", "Ae", "ElevenLabs", "Revoicer", "Midjourney"],
@@ -255,9 +225,7 @@ const tutorials = [
   {
     id: "get-notified",
     title: "Get Notified",
-    titleHe: "קבלת התראות",
     description: "An app promo showing news and iFOREX updates arriving as lock-screen notifications before shifting to the trading app. It ends with a download prompt and presents alerts as a convenient way to stay informed while away from the platform.",
-    descriptionHe: "סרטון הדרכה קצר על התראות.",
     poster: "https://i.vimeocdn.com/video/2238728960-0379f945d9eff2f5493517086c33353a33f7bae2b5fb807a9f90fa160c1b82da-d_640x360?&r=pad&region=us",
     vimeoId: "1256088097",
     tools: ["Ps", "Ai", "Ae"],
@@ -272,61 +240,42 @@ const categories = {
 };
 
 const copy = {
-  en: {
-    role: "Senior Marketing Designer", specialty: "Video & Motion",
-    bio: "I turn marketing briefs into campaigns, brand films and digital experiences. With 15+ years in fintech, technology and media, I shape ideas from concept through design and motion.",
-    cv: "CV", email: "Email", myProfile: "My profile", contactMe: "Contact me", videos: "Videos", creatives: "Marketing Creatives", websites: "Websites", tutorials: "Tutorials & Education",
-    moreVideos: "More videos", moreCreatives: "More creatives", moreWebsites: "More websites", moreTutorials: "More tutorials",
-    previousProjects: "Previous projects", nextProjects: "Next projects", galleryNavigation: "Gallery navigation", projectGallery: "Project gallery",
-    toolsUsed: "Tools used", visitSite: "Visit website", openProject: "Open project", websiteProject: "Website project",
-    websitePreview: "Desktop and mobile website previews. Hover, focus or tap to preview scrolling.",
-    footerNoteLabel: "A Note About These <span class=\"title-hook\">Projects</span>", footerDisclaimer: "I’m sharing selected work from around 14 years with iFOREX and its group companies to show my contribution, not to advertise the brands. Most projects were created hands-on before AI became part of my workflow; all rights remain with their respective owners.", play: "Play", featured: "Selected work",
-  },
-  he: {
-    role: "מעצב שיווק בכיר", specialty: "וידאו ומושן",
-    bio: "אני הופך בריפים שיווקיים לקמפיינים, סרטי מותג וחוויות דיגיטליות. עם יותר מ־15 שנות ניסיון בפינטק, טכנולוגיה ומדיה, אני מפתח רעיונות מהקונספט ועד לעיצוב ולמושן.",
-    cv: "קורות חיים", email: "דוא״ל", myProfile: "הפרופיל שלי", contactMe: "דברו איתי", videos: "וידאו", creatives: "קריאייטיב שיווקי", websites: "אתרים", tutorials: "הדרכות ולמידה",
-    moreVideos: "עוד סרטונים", moreCreatives: "עוד קריאייטיבים", moreWebsites: "עוד אתרים", moreTutorials: "עוד הדרכות",
-    previousProjects: "פרויקטים קודמים", nextProjects: "פרויקטים הבאים", galleryNavigation: "דפדוף בגלריה", projectGallery: "גלריית פרויקטים",
-    toolsUsed: "כלים בשימוש", visitSite: "מעבר לאתר", openProject: "פתיחת הפרויקט", websiteProject: "פרויקט אתר",
-    websitePreview: "תצוגת אתר למחשב ולמובייל. מעבר, מיקוד או נגיעה להצגת גלילה.",
-    footerNoteLabel: "הערה על הפרויקטים <span class=\"title-hook\">האלה</span>", footerDisclaimer: "אני משתף כאן מבחר עבודות מתקופה של כ־14 שנים עם iFOREX וחברות בקבוצה, כדי להציג את התרומה שלי ולא לפרסם את המותגים. רוב הפרויקטים נוצרו בעבודה ידנית לפני שכלי AI הפכו לחלק מתהליך העבודה שלי; כל הזכויות שמורות לבעליהן.", play: "הפעלת הסרטון", featured: "עבודות נבחרות",
-  },
+  role: "Senior Marketing Designer", specialty: "Video & Motion",
+  bio: "I turn marketing briefs into campaigns, brand films and digital experiences. With 15+ years in fintech, technology and media, I shape ideas from concept through design and motion.",
+  cv: "CV", email: "Email", myProfile: "My profile", contactMe: "Contact me", videos: "Videos", creatives: "Marketing Creatives", websites: "Websites", tutorials: "Tutorials & Education",
+  moreVideos: "More videos", moreCreatives: "More creatives", moreWebsites: "More websites", moreTutorials: "More tutorials",
+  previousProjects: "Previous projects", nextProjects: "Next projects", galleryNavigation: "Gallery navigation", projectGallery: "Project gallery",
+  toolsUsed: "Tools used", websiteProject: "Website project",
+  websitePreview: "Desktop and mobile website previews. Hover, focus or tap to preview scrolling.",
+  footerNoteLabel: "A Note About These <span class=\"title-hook\">Projects</span>", footerDisclaimer: "I’m sharing selected work from around 14 years with iFOREX and its group companies to show my contribution, not to advertise the brands. Most projects were created hands-on before AI became part of my workflow; all rights remain with their respective owners.", play: "Play", featured: "Selected work",
 };
 
-const categoryLabels = {
-  videos: { en: "Videos", he: "וידאו" },
-  creatives: { en: "Marketing Creatives", he: "קריאייטיב שיווקי" },
-  websites: { en: "Websites", he: "אתרים" },
-  tutorials: { en: "Tutorials & Education", he: "הדרכות ולמידה" },
-};
-
-const state = { language: "en", category: "videos", selectedId: "lse" };
+const state = { category: "videos", selectedId: "lse" };
 const titleHooks = {
-  lse: { en: "Public", he: "פרופיל" },
-  "30years": { en: "30 Years", he: "30 שנה" },
-  samurai: { en: "Samurai", he: "Samurai" },
-  "iforex-app": { en: "App", he: "אפליקציית" },
-  ferencvaros: { en: "Sponsorship", he: "Ferencváros" },
+  lse: { en: "Public" },
+  "30years": { en: "30 Years" },
+  samurai: { en: "Samurai" },
+  "iforex-app": { en: "App" },
+  ferencvaros: { en: "Sponsorship" },
   "be-your-best": { en: "Best" },
   "deposit-bonus-promotion": { en: "Bonus" },
   "trade-like-japanese-trader": { en: "Japanese" },
   "uncertain-times": { en: "Uncertain" },
   "iforex-affiliate-india": { en: "Affiliate" },
-  challenge: { en: "Challenge", he: "Challenge" },
-  nextgold: { en: "Gold", he: "Gold" },
-  silverrush: { en: "Silver", he: "Silver" },
-  "teach-you": { en: "Teach", he: "Teach" },
-  "aim-profits": { en: "Profits", he: "Profits" },
-  "save-invest": { en: "Invest", he: "Invest" },
-  skylabs: { en: "SkyLabs", he: "SkyLabs" },
-  iforfintech: { en: "iForFintech", he: "iForFintech" },
+  challenge: { en: "Challenge" },
+  nextgold: { en: "Gold" },
+  silverrush: { en: "Silver" },
+  "teach-you": { en: "Teach" },
+  "aim-profits": { en: "Profits" },
+  "save-invest": { en: "Invest" },
+  skylabs: { en: "SkyLabs" },
+  iforfintech: { en: "iForFintech" },
   "platform-introduction": { en: "Platform" },
-  "trade-signals": { en: "Signals", he: "Signals" },
-  "setup-account": { en: "Account", he: "חשבון" },
+  "trade-signals": { en: "Signals" },
+  "setup-account": { en: "Account" },
   "follow-the-experts": { en: "Experts" },
   "fibonacci-strategy": { en: "Fibonacci" },
-  "get-notified": { en: "Notified", he: "התראות" },
+  "get-notified": { en: "Notified" },
 };
 const elements = {
   card: document.querySelector("#featured-card"),
@@ -336,7 +285,6 @@ const elements = {
   poster: document.querySelector("#project-poster"),
   video: document.querySelector("#project-video"),
   play: document.querySelector("#play-button"),
-  siteOpen: document.querySelector("#site-open"),
   creativeFrame: document.querySelector("#creative-frame"),
   creativeImage: document.querySelector("#creative-image"),
   websitePreview: document.querySelector("#website-preview"),
@@ -363,6 +311,43 @@ const elements = {
   galleryPager: document.querySelector("#gallery-pager"),
   tabs: document.querySelector(".category-tabs"),
 };
+
+const vimeoThumbnailRequests = new Map();
+function syncVimeoThumbnail(item) {
+  if (!item.vimeoId) return;
+  let request = vimeoThumbnailRequests.get(item.vimeoId);
+  if (!request) {
+    const endpoint = new URL("https://vimeo.com/api/oembed.json");
+    endpoint.searchParams.set("url", `https://vimeo.com/${item.vimeoId}`);
+    endpoint.searchParams.set("width", "640");
+    endpoint.searchParams.set("height", "360");
+    request = fetch(endpoint, { cache: "no-store" })
+      .then((response) => {
+        if (!response.ok) throw new Error(`Vimeo oEmbed returned ${response.status}`);
+        return response.json();
+      })
+      .then((data) => {
+        if (!data.thumbnail_url) return null;
+        const thumbnail = new URL(data.thumbnail_url);
+        if (thumbnail.protocol !== "https:" || !thumbnail.hostname.endsWith("vimeocdn.com")) return null;
+        return thumbnail.href;
+      })
+      .catch(() => null);
+    vimeoThumbnailRequests.set(item.vimeoId, request);
+  }
+
+  request.then((thumbnailUrl) => {
+    if (!thumbnailUrl) return;
+    item.poster = thumbnailUrl;
+    item.galleryImage = thumbnailUrl;
+    if (currentCategory().layout === "video" && currentItem().id === item.id && elements.video.hidden) {
+      elements.poster.src = thumbnailUrl;
+    }
+    const galleryImage = elements.gallery
+      .querySelector(`.gallery-card[data-item="${item.id}"] .gallery-thumb img`);
+    if (galleryImage) galleryImage.src = thumbnailUrl;
+  });
+}
 
 const indicatorSlideTimers = new WeakMap();
 const tabTextMeasureContext = document.createElement("canvas").getContext("2d");
@@ -400,39 +385,94 @@ function updateTabIndicator(animate = false, tabs = elements.tabs) {
   const measuredWidth = desktopTabs ? Math.ceil(measureTabText(selected) + 70) : selected.offsetWidth - 3;
   const x = desktopTabs
     ? selected.offsetLeft - tabs.scrollLeft + (selected.offsetWidth - measuredWidth) / 2 - indicatorLeft
-    : selected.offsetLeft - tabs.scrollLeft - indicatorLeft + (firstMobileTab ? -1 : lastMobileTab ? 3 : 1);
+    : selected.offsetLeft - tabs.scrollLeft - indicatorLeft + (firstMobileTab ? -1 : lastMobileTab ? 4 : 1);
   tabs.style.setProperty("--indicator-x", `${x}px`);
   tabs.style.setProperty("--indicator-width", `${Math.max(0, measuredWidth)}px`);
+  const glowCenter = indicatorLeft + x + measuredWidth / 2;
+  tabs.style.setProperty("--indicator-glow-x", `${Math.max(0, Math.min(100, (glowCenter / Math.max(1, tabs.clientWidth)) * 100))}%`);
   tabs.classList.add("is-ready");
   if (animate) indicatorSlideTimers.set(tabs, window.setTimeout(() => tabs.classList.remove("is-indicator-sliding"), 280));
 }
 
 function labelFor(item, property) {
-  if (state.language === "he" && item[`${property}He`]) return item[`${property}He`];
   return item[property] || "";
-}
-
-function applyLanguage() {
-  const languageCopy = copy[state.language];
-  document.documentElement.lang = state.language;
-  document.documentElement.dir = state.language === "he" ? "rtl" : "ltr";
-  document.querySelectorAll("[data-i18n]").forEach((node) => {
-    const key = node.dataset.i18n;
-    if (languageCopy[key] !== undefined) node.innerHTML = languageCopy[key];
-  });
-  document.querySelectorAll("[data-language]").forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.dataset.language === state.language));
-  });
-  document.querySelector(".hero-contact-block .contact-icons").setAttribute("aria-label", state.language === "he" ? "קישורים לפרופיל המקצועי" : "Professional profile links");
-  renderContent();
 }
 
 function currentCategory() { return categories[state.category]; }
 function currentItem() { return currentCategory().items.find((item) => item.id === state.selectedId) || currentCategory().items[0]; }
 
+let featuredGlowFrame = 0;
+let featuredGlowPosition = null;
+let featuredGlowBounds = null;
+const featuredGlowMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function setFeaturedGlowPosition(x, y) {
+  featuredGlowPosition = { x, y };
+  elements.card.style.setProperty("--featured-glow-x", `${x}%`);
+  elements.card.style.setProperty("--featured-glow-y", `${y}%`);
+}
+
+function startFeaturedGlowDrift(startedAt = performance.now()) {
+  if (!featuredGlowBounds || featuredGlowMotionPreference.matches) return;
+  const { minX, maxX, minY, maxY } = featuredGlowBounds;
+  const moveGlow = (now) => {
+    const elapsed = (now - startedAt) / 1000;
+    const xProgress = 0.5 + 0.45 * Math.sin((elapsed / 12) * Math.PI * 2);
+    const yProgress = 0.5 + 0.45 * Math.sin((elapsed / 17) * Math.PI * 2);
+    setFeaturedGlowPosition(minX + (maxX - minX) * xProgress, minY + (maxY - minY) * yProgress);
+    featuredGlowFrame = requestAnimationFrame(moveGlow);
+  };
+  moveGlow(startedAt);
+}
+
+function syncFeaturedGlowMotion({ transition = false } = {}) {
+  cancelAnimationFrame(featuredGlowFrame);
+  featuredGlowFrame = 0;
+
+  const activeMedia = [...elements.stage.children].find((child) => !child.hidden);
+  if (!activeMedia) return;
+
+  const frameBounds = elements.cardFrame.getBoundingClientRect();
+  const mediaBounds = activeMedia.getBoundingClientRect();
+  const frameWidth = frameBounds.width - 2;
+  const frameHeight = frameBounds.height - 2;
+  if (frameWidth <= 0 || frameHeight <= 0 || !mediaBounds.width || !mediaBounds.height) return;
+
+  const safetyInset = Math.min(50, mediaBounds.width / 2, mediaBounds.height / 2);
+  featuredGlowBounds = {
+    minX: ((mediaBounds.left - frameBounds.left + safetyInset - 1) / frameWidth) * 100,
+    maxX: ((mediaBounds.right - frameBounds.left - safetyInset - 1) / frameWidth) * 100,
+    minY: ((mediaBounds.top - frameBounds.top + safetyInset - 1) / frameHeight) * 100,
+    maxY: ((mediaBounds.bottom - frameBounds.top - safetyInset - 1) / frameHeight) * 100,
+  };
+  const { minX, maxX, minY, maxY } = featuredGlowBounds;
+  const target = { x: (minX + maxX) / 2, y: (minY + maxY) / 2 };
+  const start = featuredGlowPosition;
+
+  if (!transition || !start || featuredGlowMotionPreference.matches) {
+    setFeaturedGlowPosition(target.x, target.y);
+    startFeaturedGlowDrift();
+    return;
+  }
+
+  const startedAt = performance.now();
+  const duration = 280;
+  const moveToNewMedia = (now) => {
+    const progress = Math.min(1, (now - startedAt) / duration);
+    const eased = progress * progress * (3 - 2 * progress);
+    setFeaturedGlowPosition(
+      start.x + (target.x - start.x) * eased,
+      start.y + (target.y - start.y) * eased,
+    );
+    if (progress < 1) featuredGlowFrame = requestAnimationFrame(moveToNewMedia);
+    else startFeaturedGlowDrift(now);
+  };
+  moveToNewMedia(startedAt);
+}
+
 function renderProjectTitle(item) {
   const title = labelFor(item, "title");
-  const hook = titleHooks[item.id]?.[state.language] || title;
+  const hook = titleHooks[item.id]?.en || title;
   const start = title.toLocaleLowerCase().indexOf(hook.toLocaleLowerCase());
   elements.title.replaceChildren();
   if (start < 0) {
@@ -480,13 +520,13 @@ function renderVideoStage(item) {
   elements.websitePreview.hidden = true;
   elements.websiteAction.hidden = true;
   elements.poster.src = item.poster;
+  syncVimeoThumbnail(item);
   elements.poster.alt = `${labelFor(item, "title")} video still`;
   elements.poster.hidden = false;
   elements.video.hidden = true;
   elements.play.hidden = false;
-  elements.play.setAttribute("aria-label", state.language === "he" ? `הפעלת ${labelFor(item, "title")}` : `Play ${labelFor(item, "title")}`);
+  elements.play.setAttribute("aria-label", `Play ${labelFor(item, "title")}`);
   elements.mediaFrame.classList.remove("is-playing");
-  elements.siteOpen.hidden = true;
 }
 
 function renderCreativeStage(item) {
@@ -505,7 +545,6 @@ function renderCreativeStage(item) {
   elements.creativeFrame.dataset.format = /300x250/i.test(item.image) ? "banner-300x250" : "standard";
   elements.creativeImage.src = item.image;
   elements.creativeImage.alt = labelFor(item, "title");
-  elements.siteOpen.hidden = true;
 }
 
 function renderWebsiteStage(item) {
@@ -518,7 +557,7 @@ function renderWebsiteStage(item) {
   elements.websiteBrand.textContent = labelFor(item, "title");
   elements.websiteMobileBrand.textContent = labelFor(item, "title");
   elements.websiteDomain.textContent = item.domain || labelFor(item, "title");
-  elements.websitePreview.setAttribute("aria-label", copy[state.language].websitePreview);
+  elements.websitePreview.setAttribute("aria-label", copy.websitePreview);
   const desktopPreview = item.desktopPreview || "";
   const mobilePreview = item.mobilePreview || "";
   elements.websiteDesktopImage.hidden = !desktopPreview;
@@ -531,11 +570,10 @@ function renderWebsiteStage(item) {
   if (item.url) {
     elements.websiteAction.hidden = false;
     elements.websiteAction.href = item.url;
-    elements.websiteAction.setAttribute("aria-label", state.language === "he" ? `פתיחת אתר ${labelFor(item, "title")} בחלון חדש` : `Open ${labelFor(item, "title")} website in a new tab`);
+    elements.websiteAction.setAttribute("aria-label", `Open ${labelFor(item, "title")} website in a new tab`);
   } else {
     elements.websiteAction.hidden = true;
   }
-  elements.siteOpen.hidden = true;
 }
 
 function updateWebsiteCaptureScroll() {
@@ -578,7 +616,7 @@ function fitMobileWebsitePhone() {
   const scale = Math.max(.7, Math.min(1, (underlineCenter - phoneRect.top) / phoneRect.height));
 
   phone.style.top = `${phoneRect.top - previewRect.top}px`;
-  phone.style.transformOrigin = state.language === "he" ? "top left" : "top right";
+  phone.style.transformOrigin = "top right";
   phone.style.transform = `scale(${scale})`;
 }
 
@@ -596,10 +634,10 @@ function renderGallery() {
   elements.gallery.dataset.category = state.category;
   elements.gallery.classList.toggle("is-tutorial-gallery", state.category === "tutorials");
   elements.gallery.classList.toggle("is-paged-desktop-gallery", state.category === "videos" || state.category === "tutorials");
-  elements.gallery.setAttribute("aria-label", copy[state.language].projectGallery);
-  elements.galleryPrevious.setAttribute("aria-label", copy[state.language].previousProjects);
-  elements.galleryNext.setAttribute("aria-label", copy[state.language].nextProjects);
-  elements.galleryPager.setAttribute("aria-label", copy[state.language].galleryNavigation);
+  elements.gallery.setAttribute("aria-label", copy.projectGallery);
+  elements.galleryPrevious.setAttribute("aria-label", copy.previousProjects);
+  elements.galleryNext.setAttribute("aria-label", copy.nextProjects);
+  elements.galleryPager.setAttribute("aria-label", copy.galleryNavigation);
   elements.galleryPager.dataset.layout = category.galleryLayout;
   elements.gallery.replaceChildren();
   items.forEach((item) => {
@@ -608,7 +646,7 @@ function renderGallery() {
     button.className = "gallery-card";
     button.dataset.item = item.id;
     button.setAttribute("aria-current", String(item.id === state.selectedId));
-    button.setAttribute("aria-label", state.language === "he" ? `בחירת ${labelFor(item, "title")}` : `Select ${labelFor(item, "title")}`);
+    button.setAttribute("aria-label", `Select ${labelFor(item, "title")}`);
 
     const thumb = document.createElement("span");
     thumb.className = "gallery-thumb";
@@ -636,10 +674,10 @@ function renderGallery() {
     const label = document.createElement("span");
     label.className = "gallery-label";
     label.textContent = labelFor(item, "title");
-    label.dir = state.language === "he" ? "rtl" : "ltr";
     button.append(thumb, label);
     button.addEventListener("click", () => selectItem(item.id, { focusTitle: true }));
     elements.gallery.append(button);
+    syncVimeoThumbnail(item);
   });
   const restoredScrollLeft = keepPosition ? previousScrollLeft : 0;
   elements.gallery.scrollLeft = restoredScrollLeft;
@@ -750,20 +788,18 @@ function renderContent() {
   elements.card.setAttribute("aria-busy", "false");
   elements.panel.setAttribute("aria-labelledby", `tab-${state.category}`);
   renderProjectTitle(item);
-  elements.description.textContent = state.language === "he" && item.descriptionHe ? item.descriptionHe : item.description;
-  elements.title.dir = state.language === "he" ? "rtl" : "ltr";
-  elements.description.dir = state.language === "he" ? "rtl" : "ltr";
+  elements.description.textContent = item.description;
   renderTools(item);
   if (category.layout === "creative") renderCreativeStage(item);
   else if (category.layout === "website") renderWebsiteStage(item);
   else renderVideoStage(item);
 
-  const languageCopy = copy[state.language];
+  
   const moreKey = { videos: "moreVideos", creatives: "moreCreatives", websites: "moreWebsites", tutorials: "moreTutorials" }[state.category];
-  elements.galleryTitle.textContent = languageCopy[moreKey];
+  elements.galleryTitle.textContent = copy[moreKey];
   elements.galleryTitle.id = "gallery-title";
-  elements.galleryTitle.dir = state.language === "he" ? "rtl" : "ltr";
   renderGallery();
+  syncFeaturedGlowMotion({ transition: true });
   document.querySelectorAll(".category-tabs [role=tab]").forEach((tab) => {
     tab.setAttribute("aria-selected", String(tab.dataset.category === state.category));
   });
@@ -885,13 +921,6 @@ function selectCategory(category) {
   animateUpdate(renderContent, { resizeCard: true });
 }
 
-document.querySelectorAll("[data-language]").forEach((button) => {
-  button.addEventListener("click", () => {
-    state.language = button.dataset.language;
-    applyLanguage();
-  });
-});
-
 document.querySelectorAll(".category-tabs").forEach((tablist) => {
   const tabs = [...tablist.querySelectorAll('[role="tab"]')];
   tabs.forEach((tab, index) => {
@@ -994,7 +1023,7 @@ if (softwareRail) {
       if (!label) return;
       const labelWidth = measureSoftwareLabel(label);
       item.style.setProperty("--label-width", `${labelWidth}px`);
-      item.style.setProperty("--item-expanded-width", `${56 + 14 + labelWidth}px`);
+      item.style.setProperty("--item-expanded-width", `${56 + 12 + labelWidth}px`);
     });
     softwareRail.classList.add("is-labels-ready");
   };
@@ -1006,11 +1035,19 @@ if (softwareRail) {
     if (!open || !softwareRail.classList.contains("is-labels-ready")) return;
     const label = item.querySelector(".software-label");
     if (!label || softwareItems.length < 3) return;
-    const extraWidth = 14 + measureSoftwareLabel(label);
+    const extraWidth = 12 + measureSoftwareLabel(label);
     const availableGapWidth = softwareRail.querySelector(".software-track").clientWidth - softwareItems.length * 56 - extraWidth;
     const adjacentGap = 12;
     const margin = (adjacentGap * (softwareItems.length - 1) - availableGapWidth) / (softwareItems.length - 2);
-    if (margin < 0 && item !== softwareItems.at(-1)) item.style.setProperty("margin-right", `${margin}px`);
+    const itemIndex = softwareItems.indexOf(item);
+    const expandsLeft = itemIndex >= softwareItems.length / 2;
+    const marginProperty = expandsLeft ? "margin-left" : "margin-right";
+    const hasNeighborInExpansionDirection = expandsLeft
+      ? itemIndex > 0
+      : itemIndex < softwareItems.length - 1;
+    if (margin < 0 && hasNeighborInExpansionDirection) {
+      item.style.setProperty(marginProperty, `${margin}px`);
+    }
   };
   softwareItems.forEach((item) => {
     item.addEventListener("pointerenter", () => adjustSoftwareGaps(item, true));
@@ -1060,6 +1097,8 @@ if (window.portfolioContacts?.whatsapp) {
 
 renderContent();
 syncCompactNavigation();
+window.addEventListener("resize", syncFeaturedGlowMotion, { passive: true });
+featuredGlowMotionPreference.addEventListener?.("change", syncFeaturedGlowMotion);
 
 const heroTitle = document.querySelector(".hero h1");
 const heroRole = document.querySelector(".hero-role");
@@ -1142,4 +1181,3 @@ if (heroContactBlock) {
   if (document.fonts?.ready) document.fonts.ready.then(syncMobilePortraitCenter);
   syncMobilePortraitCenter();
 }
-
