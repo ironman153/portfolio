@@ -1,6 +1,6 @@
 const ASSET = "assets/";
-const CREATIVE_ASSET = "https://ironman153.github.io/portfolio/assets/projects/";
-const CREATIVE_ASSET_VERSION = "?v=creative-png-1";
+const CREATIVE_ASSET = "https://raw.githubusercontent.com/ironman153/portfolio/main/assets/projects/";
+const CREATIVE_ASSET_VERSION = "?v=creative-png-2";
 
 const toolIcons = {
   Ps: { src: `${ASSET}icons/footer-photoshop.png`, name: "Adobe Photoshop" },
