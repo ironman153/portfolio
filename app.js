@@ -1,4 +1,5 @@
 const ASSET = "assets/";
+const CREATIVE_ASSET = "https://ironman153.github.io/portfolio/assets/projects/";
 const CREATIVE_ASSET_VERSION = "?v=20261228";
 
 const toolIcons = {
@@ -114,47 +115,47 @@ const creatives = [
     id: "nextgold",
     title: "Next Gold",
     description: "The Next Gold campaign pairs gold imagery and platform screens with a clear account offer. I set the visual direction and designed desktop and mobile banners, adapting the layout to each format while keeping the campaign visually consistent.",
-    desktopPreview: `${ASSET}projects/NextGold_br1_desktop_mas.jpg${CREATIVE_ASSET_VERSION}`,
-    mobilePreview: `${ASSET}projects/NextGold_br1_mobile_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    desktopPreview: `${CREATIVE_ASSET}NextGold_br1_desktop_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    mobilePreview: `${CREATIVE_ASSET}NextGold_br1_mobile_mas.jpg${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Ai", "Midjourney", "Fi"],
   },
   {
     id: "challenge",
     title: "Challenge Yourself",
     description: "A campaign promoting a free trader kit. I shaped the visual direction and banner layout, building a clear message hierarchy around the offer in close collaboration with the copywriter.",
-    image: `${ASSET}projects/ChallengeYourself_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
-    galleryImage: `${ASSET}projects/gallery-challenge.png${CREATIVE_ASSET_VERSION}`,
+    image: `${CREATIVE_ASSET}ChallengeYourself_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    galleryImage: `${CREATIVE_ASSET}gallery-challenge.png${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Ai", "Midjourney"],
   },
   {
     id: "teach-you",
     title: "Teach You",
     description: "The Teach You banner promotes a 12-video course that lets viewers learn trading at their own pace. I shaped the visual direction and designed the layout around the course benefit, the learning scene and the call to action.",
-    image: `${ASSET}projects/TeachYou_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
-    galleryImage: `${ASSET}projects/gallery-teach-you.png${CREATIVE_ASSET_VERSION}`,
+    image: `${CREATIVE_ASSET}TeachYou_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    galleryImage: `${CREATIVE_ASSET}gallery-teach-you.png${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Fi"],
   },
   {
     id: "aim-profits",
     title: "Aim for Profits",
     description: "The Aim for Profits banner promotes a free guide to smart trading tactics. I developed the visual direction and built the layout around the guide, using market imagery to support the message and make the offer easy to spot.",
-    image: `${ASSET}projects/AimForProfits_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
-    galleryImage: `${ASSET}projects/gallery-aim-profits.png${CREATIVE_ASSET_VERSION}`,
+    image: `${CREATIVE_ASSET}AimForProfits_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    galleryImage: `${CREATIVE_ASSET}gallery-aim-profits.png${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Fi"],
   },
   {
     id: "save-invest",
     title: "Save & Invest",
     description: "The Save & Invest creative contrasts two approaches to the same money: saving and investing. I developed the visual direction and designed the banner around that comparison, leading from the headline to the free-learning call to action.",
-    image: `${ASSET}projects/PDF-SaveInvest_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    image: `${CREATIVE_ASSET}PDF-SaveInvest_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Fi"],
   },
   {
     id: "silverrush",
     title: "Silver Rush",
     description: "The Silver Rush campaign promotes silver trading through a dedicated platform and a clear account offer. I set the visual direction and designed the desktop and mobile banners, balancing silver imagery, platform screens and campaign messaging across both formats.",
-    desktopPreview: `${ASSET}projects/SilverRush_br1_desktop_mas.jpg${CREATIVE_ASSET_VERSION}`,
-    mobilePreview: `${ASSET}projects/SilverRush_br1_mobile_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    desktopPreview: `${CREATIVE_ASSET}SilverRush_br1_desktop_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    mobilePreview: `${CREATIVE_ASSET}SilverRush_br1_mobile_mas.jpg${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Ai", "Midjourney"],
   },
 ];
