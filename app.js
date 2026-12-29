@@ -1,6 +1,6 @@
 const ASSET = "assets/";
 const CREATIVE_ASSET = "assets/projects/";
-const CREATIVE_ASSET_VERSION = "?v=project-artwork-2";
+const CREATIVE_ASSET_VERSION = "?v=project-artwork-3";
 
 const toolIcons = {
   Ps: { src: `${ASSET}icons/footer-photoshop.png`, name: "Adobe Photoshop" },
@@ -44,6 +44,15 @@ const videos = [
     galleryImage: "https://i.vimeocdn.com/video/2238731115-7469261e143874be3383b3b3bb5fb534a9dc34e0edd69dcf5ba0f154bfd8cdcb-d_640x360?&r=pad&region=us",
     vimeoId: "1256088068",
     tools: ["Ae", "Pr", "Revoicer"],
+  },
+  {
+    id: "iforex-affiliate-india",
+    title: "iFOREX Affiliate Campaign — India",
+    description: "Created for India, this recruitment film presents iFOREX’s affiliate program and its role in broadening local reach. It highlights the market’s scale and introduces the partner platform. I helped shape a clear, approachable message for prospective affiliates.",
+    poster: "https://i.vimeocdn.com/video/2238714992-c56339ba1134bbf5f9ee2e0049cf1516b249f29eba10c382808eeaf2fd92bdea-d_640x360?&r=pad&region=us",
+    galleryImage: "https://i.vimeocdn.com/video/2238714992-c56339ba1134bbf5f9ee2e0049cf1516b249f29eba10c382808eeaf2fd92bdea-d_640x360?&r=pad&region=us",
+    vimeoId: "1256088180",
+    tools: ["Ps", "Ai", "Ae", "Pr", "Camtasia", "Fi", "Midjourney", "Revoicer"],
   },
   {
     id: "iforex-app",
@@ -98,15 +107,6 @@ const videos = [
     galleryImage: "https://i.vimeocdn.com/video/2238731702-51c9c58bf48848bd270cc5b079befa1596fcc4dbb46d4f0a6c8d6f8137e9a4a4-d_640x360?&r=pad&region=us",
     vimeoId: "1256088165",
     tools: ["Ps", "Ae", "Pr", "Camtasia", "Revoicer"],
-  },
-  {
-    id: "iforex-affiliate-india",
-    title: "iFOREX Affiliate Campaign — India",
-    description: "Created for India, this recruitment film presents iFOREX’s affiliate program and its role in broadening local reach. It highlights the market’s scale and introduces the partner platform. I helped shape a clear, approachable message for prospective affiliates.",
-    poster: "https://i.vimeocdn.com/video/2238714992-c56339ba1134bbf5f9ee2e0049cf1516b249f29eba10c382808eeaf2fd92bdea-d_640x360?&r=pad&region=us",
-    galleryImage: "https://i.vimeocdn.com/video/2238714992-c56339ba1134bbf5f9ee2e0049cf1516b249f29eba10c382808eeaf2fd92bdea-d_640x360?&r=pad&region=us",
-    vimeoId: "1256088180",
-    tools: ["Ps", "Ai", "Ae", "Pr", "Camtasia", "Fi", "Midjourney", "Revoicer"],
   },
 ];
 
