@@ -808,7 +808,9 @@ function renderContent() {
   renderGallery();
   syncFeaturedGlowMotion({ transition: true });
   document.querySelectorAll(".category-tabs [role=tab]").forEach((tab) => {
-    tab.setAttribute("aria-selected", String(tab.dataset.category === state.category));
+    const isSelected = tab.dataset.category === state.category;
+    tab.setAttribute("aria-selected", String(isSelected));
+    tab.tabIndex = isSelected ? 0 : -1;
   });
   updateTabIndicator(true);
   scheduleMobileWebsitePhoneFit();
