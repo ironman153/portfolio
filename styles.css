@@ -189,10 +189,10 @@ header.hero > .hero-bottom-line { left: 0; width: 100%; max-width: none; margin-
 .project-tool { width: 50px; height: 50px; display: block; padding: 0; border: 0; border-radius: 0; overflow: visible; background: transparent; }
 .project-tool img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
-.creative-frame { min-width: 0; width: 100%; min-height: 390px; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--color-rgb-255-255-255-46); border-radius: var(--content-radius); background: var(--color-0a0d13); }
-.creative-frame img { width: min(100%, 560px); height: auto; max-height: 490px; object-fit: contain; }
-.creative-frame[data-format="banner-300x250"] { width: min(302px, 100%); height: auto; min-height: 0; aspect-ratio: 302 / 252; }
-.creative-frame[data-format="banner-300x250"] img { width: 300px; height: 250px; max-width: 100%; max-height: 100%; }
+.project-artwork-frame { min-width: 0; width: 100%; min-height: 390px; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--color-rgb-255-255-255-46); border-radius: var(--content-radius); background: var(--color-0a0d13); }
+.project-artwork-frame img { width: min(100%, 560px); height: auto; max-height: 490px; object-fit: contain; }
+.project-artwork-frame[data-format="project-artwork"] { width: min(302px, 100%); height: auto; min-height: 0; aspect-ratio: 302 / 252; }
+.project-artwork-frame[data-format="project-artwork"] img { width: 300px; height: 250px; max-width: 100%; max-height: 100%; }
 .website-preview { position: relative; width: 100%; aspect-ratio: 648 / 386; min-height: 0; overflow: visible; }
 .website-preview.is-static-preview { width: 100%; margin-inline: 0; }
 .website-desktop { position: absolute; top: 50%; left: 0; width: 95.7%; aspect-ratio: 620 / 382; overflow: hidden; padding: 7px; border: 1px solid var(--color-rgb-255-255-255-42); border-radius: 13px; background: var(--color-d8dce2); box-shadow: 0 12px 30px var(--color-rgb-0-0-0-28); transform: translateY(-50%); }
@@ -369,7 +369,7 @@ header.hero > .hero-bottom-line { left: 0; width: 100%; max-width: none; margin-
   .featured-card[data-layout="creative"], .featured-card[data-layout="website"] { grid-template-columns: minmax(300px, .9fr) minmax(0, 1fr); gap: 24px; }
   .featured-card[data-layout="creative"] { grid-template-columns: minmax(0, 302px) minmax(0, 1fr); }
   .featured-card[data-layout="website"] { width: 100%; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); padding: var(--card-gutter); gap: 16px; }
-  .creative-frame { min-height: 380px; }
+  .project-artwork-frame { min-height: 380px; }
   .software-rail { grid-template-columns: repeat(12, minmax(0, 1fr)); }
 }
 
@@ -432,7 +432,7 @@ header.hero > .hero-bottom-line { left: 0; width: 100%; max-width: none; margin-
   .featured-card { --card-gutter: 12px; --content-radius: 12px; --featured-glow-x: 50%; --featured-glow-y: 22%; padding: var(--card-gutter); border-radius: var(--radius-card); }
   .featured-card[data-layout="creative"], .featured-card[data-layout="website"] { width: 100%; grid-template-columns: minmax(0,1fr); gap: 16px; }
   .featured-stage { display: flex; justify-content: center; width: 100%; }
-  .featured-stage > .media-frame:not([hidden]), .featured-stage > .creative-frame:not([hidden]), .featured-stage > .website-preview:not([hidden]) { margin-inline: auto; }
+  .featured-stage > .media-frame:not([hidden]), .featured-stage > .project-artwork-frame:not([hidden]), .featured-stage > .website-preview:not([hidden]) { margin-inline: auto; }
   .featured-card[data-layout="website"] { padding: var(--card-gutter); }
   .featured-copy { gap: 20px; padding-top: 12px; }
   .featured-card[data-layout="video"] .featured-copy { grid-template-columns: minmax(0, 1fr); row-gap: 24px; }
@@ -475,10 +475,10 @@ header.hero > .hero-bottom-line { left: 0; width: 100%; max-width: none; margin-
   .gallery-label { width: 100%; min-height: 2.5em; margin-top: 8px; font-size: 13px; line-height: 1.2; }
   .gallery-play { width: 38px; height: 38px; }
   .gallery-play svg { width: 17px; height: 17px; }
-  .creative-frame { min-height: 270px; }
-  .creative-frame img { max-height: 350px; object-position: center; }
-  .creative-frame[data-format="banner-300x250"] { width: 100%; min-height: 0; }
-  .creative-frame[data-format="banner-300x250"] img { width: 100%; height: auto; max-width: 100%; max-height: 100%; }
+  .project-artwork-frame { min-height: 270px; }
+  .project-artwork-frame img { max-height: 350px; object-position: center; }
+  .project-artwork-frame[data-format="project-artwork"] { width: 100%; min-height: 0; }
+  .project-artwork-frame[data-format="project-artwork"] img { width: 100%; height: auto; max-width: 100%; max-height: 100%; }
   .featured-card[data-layout="website"] .website-preview { width: 100%; height: auto; aspect-ratio: 620 / 382; }
   .featured-card[data-layout="website"] .website-preview.is-static-preview { width: 100%; max-width: none; margin-inline: 0; }
   .featured-card[data-layout="website"] .website-desktop { width: 100%; }
@@ -524,33 +524,33 @@ header.hero > .hero-bottom-line { left: 0; width: 100%; max-width: none; margin-
     max-width: none;
     margin: 0;
   }
-  .featured-card[data-layout="creative"]:has(.creative-frame[data-format="banner-300x250"]) {
+  .featured-card[data-layout="creative"]:has(.project-artwork-frame[data-format="project-artwork"]) {
     grid-template-columns: minmax(252px, min(302px, 50%)) minmax(0, 1fr);
     gap: clamp(16px, 2.5vw, 24px);
     align-items: center;
     container-type: inline-size;
   }
-  .featured-card[data-layout="creative"]:has(.creative-frame[data-format="banner-300x250"]) .featured-copy {
+  .featured-card[data-layout="creative"]:has(.project-artwork-frame[data-format="project-artwork"]) .featured-copy {
     align-self: stretch;
     min-width: 0;
     justify-content: flex-start;
     gap: 0;
     padding: 0;
   }
-  .featured-card[data-layout="creative"]:has(.creative-frame[data-format="banner-300x250"]) .creative-frame[data-format="banner-300x250"] {
+  .featured-card[data-layout="creative"]:has(.project-artwork-frame[data-format="project-artwork"]) .project-artwork-frame[data-format="project-artwork"] {
     width: min(302px, 100%);
     min-width: 252px;
     aspect-ratio: 302 / 252;
     min-height: 0;
     margin-inline: auto;
   }
-  .featured-card[data-layout="creative"]:has(.creative-frame[data-format="banner-300x250"]) .creative-frame[data-format="banner-300x250"] img {
+  .featured-card[data-layout="creative"]:has(.project-artwork-frame[data-format="project-artwork"]) .project-artwork-frame[data-format="project-artwork"] img {
     width: 100%;
     height: auto;
     max-width: 300px;
     max-height: none;
   }
-  .featured-card[data-layout="creative"]:has(.creative-frame[data-format="banner-300x250"]) .project-tool {
+  .featured-card[data-layout="creative"]:has(.project-artwork-frame[data-format="project-artwork"]) .project-tool {
     width: clamp(41.67px, calc(16.667cqi + clamp(2.667px, .417vw, 4px) - .333px), 50px);
     height: clamp(41.67px, calc(16.667cqi + clamp(2.667px, .417vw, 4px) - .333px), 50px);
     flex-basis: clamp(41.67px, calc(16.667cqi + clamp(2.667px, .417vw, 4px) - .333px), 50px);
@@ -558,7 +558,7 @@ header.hero > .hero-bottom-line { left: 0; width: 100%; max-width: none; margin-
 }
 
 @media (min-width: 961px) {
-  .featured-card[data-layout="creative"]:has(.creative-frame[data-format="banner-300x250"]) {
+  .featured-card[data-layout="creative"]:has(.project-artwork-frame[data-format="project-artwork"]) {
     grid-template-columns: minmax(252px, min(302px, 50%)) minmax(0, 1fr);
   }
 }
@@ -570,8 +570,8 @@ header.hero > .hero-bottom-line { left: 0; width: 100%; max-width: none; margin-
     max-width: none;
     margin-inline: 0;
   }
-  .featured-card[data-layout="creative"]:has(.creative-frame[data-format="banner-300x250"]) { container-type: inline-size; }
-  .featured-card[data-layout="creative"]:has(.creative-frame[data-format="banner-300x250"]) .project-tool {
+  .featured-card[data-layout="creative"]:has(.project-artwork-frame[data-format="project-artwork"]) { container-type: inline-size; }
+  .featured-card[data-layout="creative"]:has(.project-artwork-frame[data-format="project-artwork"]) .project-tool {
     width: clamp(40px, calc(16.667cqi - .333px), 50px);
     height: clamp(40px, calc(16.667cqi - .333px), 50px);
     flex-basis: clamp(40px, calc(16.667cqi - .333px), 50px);

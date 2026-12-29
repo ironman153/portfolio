@@ -1,6 +1,6 @@
 const ASSET = "assets/";
 const CREATIVE_ASSET = "assets/projects/";
-const CREATIVE_ASSET_VERSION = "?v=creative-jpg-1";
+const CREATIVE_ASSET_VERSION = "?v=project-artwork-2";
 
 const toolIcons = {
   Ps: { src: `${ASSET}icons/footer-photoshop.png`, name: "Adobe Photoshop" },
@@ -123,7 +123,8 @@ const creatives = [
     id: "challenge",
     title: "Challenge Yourself",
     description: "A campaign promoting a free trader kit. I shaped the visual direction and banner layout, building a clear message hierarchy around the offer in close collaboration with the copywriter.",
-    image: `${CREATIVE_ASSET}ChallengeYourself_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    image: `${CREATIVE_ASSET}ChallengeYourself.jpg${CREATIVE_ASSET_VERSION}`,
+    artworkLayout: "project-artwork",
     galleryImage: `${CREATIVE_ASSET}gallery-challenge.png${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Ai", "Midjourney"],
   },
@@ -131,7 +132,8 @@ const creatives = [
     id: "teach-you",
     title: "Teach You",
     description: "The Teach You banner promotes a 12-video course that lets viewers learn trading at their own pace. I shaped the visual direction and designed the layout around the course benefit, the learning scene and the call to action.",
-    image: `${CREATIVE_ASSET}TeachYou_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    image: `${CREATIVE_ASSET}TeachYou.jpg${CREATIVE_ASSET_VERSION}`,
+    artworkLayout: "project-artwork",
     galleryImage: `${CREATIVE_ASSET}gallery-teach-you.png${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Fi"],
   },
@@ -139,7 +141,8 @@ const creatives = [
     id: "aim-profits",
     title: "Aim for Profits",
     description: "The Aim for Profits banner promotes a free guide to smart trading tactics. I developed the visual direction and built the layout around the guide, using market imagery to support the message and make the offer easy to spot.",
-    image: `${CREATIVE_ASSET}AimForProfits_br1_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    image: `${CREATIVE_ASSET}AimForProfits.jpg${CREATIVE_ASSET_VERSION}`,
+    artworkLayout: "project-artwork",
     galleryImage: `${CREATIVE_ASSET}gallery-aim-profits.png${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Fi"],
   },
@@ -147,8 +150,9 @@ const creatives = [
     id: "save-invest",
     title: "Save & Invest",
     description: "The Save & Invest creative contrasts two approaches to the same money: saving and investing. I developed the visual direction and designed the banner around that comparison, leading from the headline to the free-learning call to action.",
-    image: `${CREATIVE_ASSET}PDF-SaveInvest_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
-    galleryImage: `${CREATIVE_ASSET}PDF-SaveInvest_300x250_mas.jpg${CREATIVE_ASSET_VERSION}`,
+    image: `${CREATIVE_ASSET}SaveInvest.jpg${CREATIVE_ASSET_VERSION}`,
+    artworkLayout: "project-artwork",
+    galleryImage: `${CREATIVE_ASSET}SaveInvest.jpg${CREATIVE_ASSET_VERSION}`,
     tools: ["Ps", "Fi"],
   },
   {
@@ -288,8 +292,8 @@ const elements = {
   poster: document.querySelector("#project-poster"),
   video: document.querySelector("#project-video"),
   play: document.querySelector("#play-button"),
-  creativeFrame: document.querySelector("#creative-frame"),
-  creativeImage: document.querySelector("#creative-image"),
+  projectArtworkFrame: document.querySelector("#project-artwork-frame"),
+  projectArtworkImage: document.querySelector("#project-artwork-image"),
   websitePreview: document.querySelector("#website-preview"),
   websiteDomain: document.querySelector("#website-domain"),
   websiteBrand: document.querySelector("#website-brand"),
@@ -519,7 +523,7 @@ function renderTools(item) {
 
 function renderVideoStage(item) {
   elements.mediaFrame.hidden = false;
-  elements.creativeFrame.hidden = true;
+  elements.projectArtworkFrame.hidden = true;
   elements.websitePreview.hidden = true;
   elements.websiteAction.hidden = true;
   elements.poster.src = item.poster;
@@ -542,17 +546,17 @@ function renderCreativeStage(item) {
   }
   elements.card.dataset.layout = "creative";
   elements.mediaFrame.hidden = true;
-  elements.creativeFrame.hidden = false;
+  elements.projectArtworkFrame.hidden = false;
   elements.websitePreview.hidden = true;
   elements.websiteAction.hidden = true;
-  elements.creativeFrame.dataset.format = /300x250/i.test(item.image) ? "banner-300x250" : "standard";
-  elements.creativeImage.src = item.image;
-  elements.creativeImage.alt = labelFor(item, "title");
+  elements.projectArtworkFrame.dataset.format = item.artworkLayout || "standard";
+  elements.projectArtworkImage.src = item.image;
+  elements.projectArtworkImage.alt = labelFor(item, "title");
 }
 
 function renderWebsiteStage(item) {
   elements.mediaFrame.hidden = true;
-  elements.creativeFrame.hidden = true;
+  elements.projectArtworkFrame.hidden = true;
   elements.websitePreview.hidden = false;
   elements.websitePreview.classList.remove("is-static-preview");
   document.querySelector(".website-desktop").classList.remove("is-scroll-playing");
